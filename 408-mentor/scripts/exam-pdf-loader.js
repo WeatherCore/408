@@ -18,6 +18,7 @@
  *   node scripts/exam-pdf-loader.js stats                 # 查看题库统计
  *   node scripts/exam-pdf-loader.js search <关键词>...       # 搜索索引中的题目（多关键词 AND；topics 命中优先）
  *   node scripts/exam-pdf-loader.js search --or <关键词>...  # 多关键词 OR（并集去重，用于跨科综合题检索）
+ *   node scripts/exam-pdf-loader.js search --syn <关键词>... # 同义词组扩展检索（快排≡快速排序、TLB≡快表）
  *   node scripts/exam-pdf-loader.js --help                # 显示帮助
  *
  * 设计说明：
@@ -37,6 +38,29 @@ const ANSWERS_DIR = path.join(ROOT, 'data', 'answers');
 const ARCHIVE_DIR = path.join(ROOT, 'references', 'exam-archive');
 const TEXT_DIR = path.join(ARCHIVE_DIR, 'extracted-text');
 const INDEX_PATH = path.join(ARCHIVE_DIR, 'exam-index.json');
+const SYN_PATH = path.join(ARCHIVE_DIR, 'search-synonyms.json');
+
+/**
+ * 加载同义词组表（search --syn 用）。
+ * 组内词视为同义（检索时组内任一词命中即算该关键词命中）；
+ * 无表/损坏时返回空数组并降级为原词检索，不阻塞 search。
+ */
+let _synGroups = null;
+function loadSynonymGroups() {
+  if (_synGroups) return _synGroups;
+  try {
+    const data = JSON.parse(fs.readFileSync(SYN_PATH, 'utf-8'));
+    const groups = Array.isArray(data.groups) ? data.groups : [];
+    // 统一小写（检索匹配全部小写比较），组内去重
+    _synGroups = groups
+      .filter(g => Array.isArray(g) && g.length > 0)
+      .map(g => [...new Set(g.map(w => String(w).toLowerCase()))]);
+  } catch (e) {
+    console.error(`[WARN] 同义词表加载失败，--syn 降级为原词检索：${e.message}`);
+    _synGroups = [];
+  }
+  return _synGroups;
+}
 
 // PDF-Craft Python 路径（需先运行 scripts/pdfcraft/setup.bat 初始化环境）
 function getPdfcraftPython() {
@@ -77,7 +101,7 @@ function stripPageMarkers(raw) {
  */
 function listExamPDFs() {
   const years = [];
-  for (const subdir of ['2010-2019', '2020-2025']) {
+  for (const subdir of ['2009-2019', '2020-2025']) {
     const dir = path.join(EXAMS_DIR, subdir);
     if (!fs.existsSync(dir)) continue;
     for (const file of fs.readdirSync(dir)) {
@@ -415,10 +439,13 @@ function backfill(force) {
  * 传入 mode='or' 时为 OR 语义（并集去重），用于冲刺模式跨科综合题检索——
  * 跨科 hub 关键词较多，AND 全命中几乎必然为空导致永远回退自出题，改用 OR 并集后
  * 能真实召回跨科真题，再按 type!=='choice'（综合题）优先排序。
+ * useSyn=true 时启用同义词组扩展（references/exam-archive/search-synonyms.json）：
+ * 每个关键词映射为同义词组，组内任一词命中即视为该关键词命中；
+ * "虚拟内存/虚拟存储器/请求分页"、"快排/快速排序" 等不同词根的同义表达不再漏检。
  * 排序规则：topics 命中权重（10 分/词）远高于 rawText 命中（1 分/词），
  * 得分相同则按年份倒序（优先近 6 年真题）。
  */
-function searchIndex(keywords, mode = 'and') {
+function searchIndex(keywords, mode = 'and', useSyn = false) {
   if (!fs.existsSync(INDEX_PATH)) {
     console.log('[WARN] 索引尚未建立，无法搜索。');
     return;
@@ -428,27 +455,38 @@ function searchIndex(keywords, mode = 'and') {
   const questions = index.questions || [];
   const kws = keywords.map(k => k.toLowerCase());
 
+  // 同义扩展：每个关键词映射为 { orig, words }（无同义词时 words 仅含原词）
+  const synGroups = useSyn ? loadSynonymGroups() : [];
+  const kwSets = kws.map(kw => {
+    const group = synGroups.find(g => g.includes(kw));
+    return { orig: kw, words: group || [kw] };
+  });
+
   const scored = [];
   for (const q of questions) {
     const topicsText = (q.topics?.join(' ') || '').toLowerCase();
     const rawText = (q.rawText || '').toLowerCase();
     const combined = `${topicsText} ${rawText}`;
     const matches = mode === 'or'
-      ? kws.some(kw => combined.includes(kw))
-      : kws.every(kw => combined.includes(kw));
+      ? kwSets.some(({ words }) => words.some(kw => combined.includes(kw)))
+      : kwSets.every(({ words }) => words.some(kw => combined.includes(kw)));
     if (!matches) continue;
 
     let score = 0;
-    for (const kw of kws) {
-      if (topicsText.includes(kw)) score += 10;
-      if (rawText.includes(kw)) score += 1;
+    for (const { words } of kwSets) {
+      // 组内任一词命中即计分（取一次，不因同义词重复加分）
+      if (words.some(kw => topicsText.includes(kw))) score += 10;
+      if (words.some(kw => rawText.includes(kw))) score += 1;
     }
     scored.push({ q, score });
   }
   scored.sort((a, b) => b.score - a.score || b.q.year - a.q.year || a.q.number - b.q.number);
 
+  // 展示扩展信息：命中同义词组的关键词标注（≡ 备选词），便于核验召回来源
+  const kwLabel = ({ orig, words }) =>
+    words.length > 1 ? `"${orig}"(≡${words.filter(w => w !== orig).join('/')})` : `"${orig}"`;
   const joiner = mode === 'or' ? ' ∪ ' : ' + ';
-  console.log(`\n🔍 搜索 ${keywords.map(k => `"${k}"`).join(joiner)}（${mode === 'or' ? 'OR 并集' : 'AND'}）：${scored.length} 条结果\n`);
+  console.log(`\n🔍 搜索 ${kwSets.map(kwLabel).join(joiner)}（${mode === 'or' ? 'OR 并集' : 'AND'}${useSyn ? ' + 同义扩展' : ''}）：${scored.length} 条结果\n`);
   scored.slice(0, 10).forEach(({ q, score }) => {
     const page = q.examPage ? `第${q.examPage}页` : '页码未知';
     console.log(`[${q.year}] 第${q.number}题 | ${q.type} | ${page} | ${q.subject || '?'} | 得分${score} | ${q.topics?.join(', ') || '未标注'}`);
@@ -474,6 +512,7 @@ function showHelp() {
   console.log(`  stats                 查看题库统计`);
   console.log(`  search <关键词>...      搜索索引中的题目（多关键词 AND；topics 命中优先于 rawText 命中）`);
   console.log(`  search --or <关键词>... 多关键词 OR 并集（用于冲刺模式跨科综合题检索）`);
+  console.log(`  search --syn <关键词>... 启用同义词组扩展（快排≡快速排序、TLB≡快表 等，词表见 references/exam-archive/search-synonyms.json）`);
   console.log(`  --help                显示帮助`);
 console.log(`\n索引构建流程：`);
   console.log(`  1. extract-all  → 提取 34 个 PDF 的纯文本`);
@@ -512,12 +551,13 @@ function main() {
     case 'search': {
       const rest = args.slice(1);
       const mode = rest.includes('--or') ? 'or' : 'and';
-      const kws = rest.filter(a => a !== '--or');
+      const useSyn = rest.includes('--syn');
+      const kws = rest.filter(a => a !== '--or' && a !== '--syn');
       if (!kws.length) {
-        console.error('用法：search [--or] <关键词> [关键词2 ...]（默认 AND；--or 为并集）');
+        console.error('用法：search [--or] [--syn] <关键词> [关键词2 ...]（默认 AND；--or 为并集；--syn 启用同义词组扩展）');
         process.exit(1);
       }
-      searchIndex(kws, mode);
+      searchIndex(kws, mode, useSyn);
       break;
     }
     case '--help':
