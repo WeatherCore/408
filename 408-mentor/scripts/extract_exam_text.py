@@ -139,7 +139,7 @@ def extract_pdf(pdf_path, output_path=None, use_ocr_fallback=True):
 def get_all_pdfs():
     """获取所有真题和答案 PDF 列表"""
     pdfs = []
-    for subdir in ["2010-2019", "2020-2025"]:
+    for subdir in ["2009-2019", "2020-2025"]:
         for data_dir, ptype in [(EXAMS_DIR, "exam"), (ANSWERS_DIR, "answer")]:
             d = data_dir / subdir
             if not d.exists():
