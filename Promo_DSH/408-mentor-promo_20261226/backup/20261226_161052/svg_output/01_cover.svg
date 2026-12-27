@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Noto Sans SC">
+  <defs>
+    <filter id="shadow-1">
+      <feDropShadow dx="0" dy="14" stdDeviation="28" flood-color="#000000" flood-opacity="0.14" />
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="#F7F4EC" />
+  <line x1="44" y1="0" x2="44" y2="720" fill="none" stroke="#B93A24" stroke-width="1.1" stroke-opacity="0.16" id="rule-1" data-pptx-role="decoration" />
+  <g id="cover-papers" data-pptx-bounds="713.41 58.73 503.18 377.48">
+    <image href="../images/clips/2024_Q45.png" data-pptx-alt="2024 年 408 真题第 45 题，综合题" x="810" y="72" width="390" height="155" preserveAspectRatio="xMidYMid meet" filter="url(#shadow-1)" transform="rotate(3.2 1005 149.5)" />
+    <rect x="810" y="72" width="390" height="155" fill="none" stroke="#FFFFFF" stroke-width="5" transform="rotate(3.2 1005 149.5)" />
+    <image href="../images/clips/2021_Q28.png" data-pptx-alt="2021 年 408 真题第 28 题，操作系统选择题" x="720" y="252" width="490" height="169" preserveAspectRatio="xMidYMid meet" filter="url(#shadow-1)" transform="rotate(-3 965 336.5)" />
+    <rect x="720" y="252" width="490" height="169" fill="none" stroke="#FFFFFF" stroke-width="5" transform="rotate(-3 965 336.5)" />
+  </g>
+  <g id="cover-type" data-pptx-bounds="62 58 657.19 507.6">
+    <text x="72" y="70.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="1.6" font-weight="bold" font-style="normal" fill="#2F5D8A">AN AI MENTOR FOR CHINA'S 408 EXAM</text>
+    <text x="62" y="259.7" font-size="202" font-family="Noto Serif SC" text-anchor="start" letter-spacing="-4" font-weight="bold" font-style="normal" fill="#17191C">408</text>
+    <text x="430" y="262.6" font-size="76" text-anchor="start" letter-spacing="1.2" font-weight="normal" font-style="normal" fill="#B93A24">mentor</text>
+    <path fill="none" stroke="#B93A24" stroke-width="3.2" stroke-opacity="1" stroke-linecap="round" d="M 434.0 282.0 Q 549.0 286.5 664.0 279.5" />
+    <text x="72" y="375.7" font-size="42" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C"><tspan x="72" dy="0"><tspan>把 17 年真题，</tspan></tspan><tspan x="72" dy="56.28" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan>装进一份会讲</tspan></tspan><tspan x="72" dy="56.28" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan>「</tspan><tspan fill="#B93A24">为什么</tspan><tspan>」的教案。</tspan></tspan></text>
+    <text x="72" y="559.3" font-size="18" text-anchor="start" letter-spacing="0.2" font-weight="normal" font-style="normal" fill="#3E4247">2009—2025 · 799 道真题 · 4 科 · 1 位记得住你的 AI 良师</text>
+  </g>
+  <g id="cover-note" data-pptx-bounds="747.5 461.7 225.6 72.95" font-weight="normal" text-anchor="start">
+    <text x="748" y="487.25" font-size="25" font-family="Noto Serif SC" font-style="italic" fill="#B93A24" transform="rotate(-2.2 860.3 481)">真题，不是装饰。</text>
+    <text x="748" y="524.15" font-size="19" font-style="normal" fill="#3E4247" transform="rotate(-2.2 848.35 519.4)">是每一次讲解的起点。</text>
+  </g>
+  <g id="cover-meta" data-pptx-bounds="71.6 621.6 936.4 34.4">
+    <line x1="72" y1="622" x2="300" y2="622" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="72" y="650.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="0.9" font-weight="normal" font-style="normal" fill="#6B6C69">WEATHERCORE / 408 · MIT LICENSE</text>
+    <text x="1008" y="650.75" font-size="15" font-family="Consolas" text-anchor="end" letter-spacing="0.9" font-weight="normal" font-style="normal" fill="#6B6C69">2026</text>
+  </g>
+</svg>

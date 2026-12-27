@@ -1,0 +1,577 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "early",
+  "canonical_authoring": true,
+  "target": "D:\\1\\408\\Promo_DSH\\408-mentor-promo_20261226",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "5af03e0d5814dcb0e756591dc4532019b627eff0a32078c253060bae72f976d1",
+    "file_count": 5,
+    "files": [
+      {
+        "file": "01_cover.svg",
+        "sha256": "73c5237e9188c93c6a3a5338fccd81f23e6adbb72475bb91a12b4313f66cb346"
+      },
+      {
+        "file": "02_gap.svg",
+        "sha256": "8b3f2b6aedc69d5533b45ddfe2cc46445cd59a877a8ca50cd83dee64c319476b"
+      },
+      {
+        "file": "03_mentor.svg",
+        "sha256": "445f5264dc3bedbbf5786e60e784c8fe12b5aa6c6d527352d17fdeb0b6e981ea"
+      },
+      {
+        "file": "04_lesson.svg",
+        "sha256": "2609f060e70fdd398e9aa18ed1bba1844a3f2c80c1cca30a0c5ec5ee542aa825"
+      },
+      {
+        "file": "05_questions.svg",
+        "sha256": "ec2c2b0d6ad51502a4c0811fd81399240a4376736e080821bbabba308e07108f"
+      }
+    ]
+  },
+  "summary": {
+    "total": 5,
+    "passed": 5,
+    "warnings": 0,
+    "errors": 0,
+    "file_errors": 0,
+    "file_warnings": 0,
+    "project_errors": 0,
+    "project_warnings": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 0,
+      "issues": []
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 5,
+    "totals": {
+      "text_elements": 87,
+      "image_placements": 4,
+      "shaped_clips": 0,
+      "nested_crops": 0,
+      "icons": 0,
+      "svg_geometry_elements": 42,
+      "preset_shapes": 0,
+      "expressive_preset_shapes": 0,
+      "page_frame_elements": 5,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 3,
+      "gradient_uses": 0,
+      "filter_uses": 5,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 2,
+      "shaped_clips": 0,
+      "icons": 0,
+      "presets": 0,
+      "expressive_presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 3,
+      "gradient_uses": 0,
+      "filter_uses": 3,
+      "text_effects": 0
+    },
+    "relationship_pages": null,
+    "relationship_none_pages": null,
+    "relationship_unparsed_pages": null,
+    "geometry_elements": {
+      "circle": 5,
+      "ellipse": 0,
+      "line": 18,
+      "path": 1,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 18
+    },
+    "preset_names": {},
+    "expressive_preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_fit_modes": {
+      "meet": 4,
+      "slice": 0,
+      "none": 0
+    },
+    "image_page_max_frame_share_range": [
+      0.1016,
+      0.1175
+    ]
+  },
+  "typography": {
+    "total_visible_chars": 929,
+    "p10_pt": 9.0,
+    "p50_pt": 13.5,
+    "p90_pt": 21.8,
+    "pct_below_11pt": 18.1,
+    "pct_below_12pt": 31.8,
+    "smallest_slides": [
+      {
+        "slide": "02_gap.svg",
+        "visible_chars": 160,
+        "p50_pt": 13.5,
+        "pct_below_11pt": 23.1
+      },
+      {
+        "slide": "04_lesson.svg",
+        "visible_chars": 239,
+        "p50_pt": 13.5,
+        "pct_below_11pt": 17.2
+      },
+      {
+        "slide": "05_questions.svg",
+        "visible_chars": 219,
+        "p50_pt": 13.5,
+        "pct_below_11pt": 16.9
+      }
+    ],
+    "densest_slides": [
+      {
+        "slide": "04_lesson.svg",
+        "visible_chars": 239,
+        "p50_pt": 13.5
+      },
+      {
+        "slide": "05_questions.svg",
+        "visible_chars": 219,
+        "p50_pt": 13.5
+      },
+      {
+        "slide": "03_mentor.svg",
+        "visible_chars": 174,
+        "p50_pt": 14.2
+      }
+    ],
+    "by_category": {
+      "body": {
+        "pct_chars": 83.4,
+        "p50_pt": 13.5
+      },
+      "footer_source": {
+        "pct_chars": 16.6,
+        "p50_pt": 9.0
+      }
+    }
+  },
+  "font_usage": [
+    {
+      "family": "Consolas",
+      "language": "zh-CN",
+      "slots": [
+        "latin",
+        "ea"
+      ],
+      "digits": true
+    },
+    {
+      "family": "Noto Serif SC",
+      "language": "zh-CN",
+      "slots": [
+        "latin",
+        "ea"
+      ],
+      "digits": true
+    },
+    {
+      "family": "Noto Sans SC",
+      "language": "zh-CN",
+      "slots": [
+        "latin",
+        "ea"
+      ],
+      "digits": true
+    }
+  ],
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": [],
+    "visual_craft": []
+  },
+  "diagnostics": [],
+  "files": [
+    {
+      "file": "01_cover.svg",
+      "path": "D:\\1\\408\\Promo_DSH\\408-mentor-promo_20261226\\svg_output\\01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 9,
+          "images": {
+            "placements": 2,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 2,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [
+              "2021_Q28.png",
+              "2024_Q45.png"
+            ],
+            "max_frame_share": 0.1016
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 2,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Noto Sans SC",
+          "Noto Serif SC"
+        ],
+        "text_elements": 9,
+        "tspan_elements": 8,
+        "overlapping_root_bounds": [
+          "<g id=\"cover-papers\"> data-pptx-bounds overlaps <g id=\"cover-type\"> data-pptx-bounds by 60.9px x 389.6px",
+          "<g id=\"cover-type\"> data-pptx-bounds overlaps <g id=\"cover-note\"> data-pptx-bounds by 16.6px x 72.9px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "73c5237e9188c93c6a3a5338fccd81f23e6adbb72475bb91a12b4313f66cb346"
+    },
+    {
+      "file": "02_gap.svg",
+      "path": "D:\\1\\408\\Promo_DSH\\408-mentor-promo_20261226\\svg_output\\02_gap.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 16,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Noto Sans SC",
+          "Noto Serif SC"
+        ],
+        "text_elements": 16,
+        "tspan_elements": 6,
+        "overlapping_root_bounds": [
+          "<g id=\"gap-copy\"> data-pptx-bounds overlaps <g id=\"gap-symptoms\"> data-pptx-bounds by 27.0px x 400.8px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "8b3f2b6aedc69d5533b45ddfe2cc46445cd59a877a8ca50cd83dee64c319476b"
+    },
+    {
+      "file": "03_mentor.svg",
+      "path": "D:\\1\\408\\Promo_DSH\\408-mentor-promo_20261226\\svg_output\\03_mentor.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 18,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Noto Sans SC",
+          "Noto Serif SC"
+        ],
+        "text_elements": 18,
+        "tspan_elements": 8
+      },
+      "passed": true,
+      "source_sha256": "445f5264dc3bedbbf5786e60e784c8fe12b5aa6c6d527352d17fdeb0b6e981ea"
+    },
+    {
+      "file": "04_lesson.svg",
+      "path": "D:\\1\\408\\Promo_DSH\\408-mentor-promo_20261226\\svg_output\\04_lesson.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 27,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 1,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 5,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Noto Sans SC",
+          "Noto Serif SC"
+        ],
+        "text_elements": 27,
+        "tspan_elements": 3
+      },
+      "passed": true,
+      "source_sha256": "2609f060e70fdd398e9aa18ed1bba1844a3f2c80c1cca30a0c5ec5ee542aa825"
+    },
+    {
+      "file": "05_questions.svg",
+      "path": "D:\\1\\408\\Promo_DSH\\408-mentor-promo_20261226\\svg_output\\05_questions.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 2,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 2,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [
+              "2021_Q28.png",
+              "2024_Q45.png"
+            ],
+            "max_frame_share": 0.1175
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 2,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Noto Sans SC",
+          "Noto Serif SC"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 3
+      },
+      "passed": true,
+      "source_sha256": "ec2c2b0d6ad51502a4c0811fd81399240a4376736e080821bbabba308e07108f"
+    }
+  ]
+}

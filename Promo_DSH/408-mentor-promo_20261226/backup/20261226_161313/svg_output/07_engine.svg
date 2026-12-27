@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Noto Sans SC">
+  <rect width="1280" height="720" fill="#F7F4EC" />
+  <line x1="44" y1="0" x2="44" y2="720" fill="none" stroke="#B93A24" stroke-width="1.1" stroke-opacity="0.16" id="rule-1" data-pptx-role="decoration" />
+  <g id="engine-copy" data-pptx-bounds="0 0 1280 720">
+    <text x="72" y="70.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="1.4" font-weight="bold" font-style="normal" fill="#B93A24">06 / THE ENGINE</text>
+    <text x="72" y="135.1" font-size="46" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">不是提示词包。是一条可验证的工程链路。</text>
+    <text x="72" y="175.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247">从 17 年 PDF 到可检索的真题，每一步都有脚本、数据和校验。</text>
+    <line x1="117" y1="282" x2="323" y2="282" fill="none" stroke="#D7D0C2" stroke-width="1.2" stroke-opacity="1" />
+    <line x1="357" y1="282" x2="563" y2="282" fill="none" stroke="#D7D0C2" stroke-width="1.2" stroke-opacity="1" />
+    <line x1="597" y1="282" x2="803" y2="282" fill="none" stroke="#D7D0C2" stroke-width="1.2" stroke-opacity="1" />
+    <line x1="837" y1="282" x2="1043" y2="282" fill="none" stroke="#D7D0C2" stroke-width="1.2" stroke-opacity="1" />
+    <line x1="1077" y1="282" x2="1180" y2="282" fill="none" stroke="#D7D0C2" stroke-width="1.2" stroke-opacity="1" />
+    <circle cx="100" cy="282" r="17" fill="#F7F4EC" stroke="#B93A24" stroke-width="1.5" />
+    <text x="100" y="283.2" font-size="12" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#B93A24">1</text>
+    <text x="100" y="329" font-size="20" font-family="Noto Serif SC" text-anchor="middle" font-weight="normal" font-style="normal" fill="#17191C">17 年 PDF</text>
+    <text x="100" y="355.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#6B6C69">2009—2025</text>
+    <circle cx="340" cy="282" r="17" fill="#F7F4EC" stroke="#B93A24" stroke-width="1.5" />
+    <text x="340" y="283.2" font-size="12" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#B93A24">2</text>
+    <text x="340" y="329" font-size="20" font-family="Noto Serif SC" text-anchor="middle" font-weight="normal" font-style="normal" fill="#17191C">文本提取</text>
+    <text x="340" y="355.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#6B6C69">PyMuPDF + OCR</text>
+    <circle cx="580" cy="282" r="17" fill="#F7F4EC" stroke="#B93A24" stroke-width="1.5" />
+    <text x="580" y="283.2" font-size="12" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#B93A24">3</text>
+    <text x="580" y="329" font-size="20" font-family="Noto Serif SC" text-anchor="middle" font-weight="normal" font-style="normal" fill="#17191C">按题分割</text>
+    <text x="580" y="355.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#6B6C69">每年 47 题</text>
+    <circle cx="820" cy="282" r="17" fill="#F7F4EC" stroke="#B93A24" stroke-width="1.5" />
+    <text x="820" y="283.2" font-size="12" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#B93A24">4</text>
+    <text x="820" y="329" font-size="20" font-family="Noto Serif SC" text-anchor="middle" font-weight="normal" font-style="normal" fill="#17191C">知识点标注</text>
+    <text x="820" y="355.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#6B6C69">4,740 条关联</text>
+    <circle cx="1060" cy="282" r="17" fill="#F7F4EC" stroke="#B93A24" stroke-width="1.5" />
+    <text x="1060" y="283.2" font-size="12" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#B93A24">5</text>
+    <text x="1060" y="329" font-size="20" font-family="Noto Serif SC" text-anchor="middle" font-weight="normal" font-style="normal" fill="#17191C">倒排索引</text>
+    <text x="1060" y="355.3" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#6B6C69">1,947 个键</text>
+    <rect x="72" y="400" width="560" height="170" fill="#FFFFFF" stroke="#D7D0C2" stroke-width="0.8" />
+    <rect x="72" y="400" width="4" height="170" fill="#B93A24" stroke="none" />
+    <text x="92" y="427.05" font-size="13" font-family="Consolas" text-anchor="start" letter-spacing="0.8" font-weight="bold" font-style="normal" fill="#B93A24">REAL OUTPUT / 节选</text>
+    <text x="92" y="463.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">$ node scripts/exam-pdf-loader.js stats<tspan x="92" dy="27.9" data-paragraph-soft-break="0" data-paragraph-line-break="1">总题目数：799</tspan><tspan x="92" dy="27.9" data-paragraph-soft-break="0" data-paragraph-line-break="1">choice: 680 / comprehensive: 119</tspan><tspan x="92" dy="27.9" data-paragraph-soft-break="0" data-paragraph-line-break="1">ds 218 · co 218 · os 209 · net 154</tspan></text>
+    <line x1="680" y1="390" x2="932" y2="390" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="680" y="434" font-size="40" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#17191C">99.87%</text>
+    <text x="680" y="463.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">单题裁剪覆盖</text>
+    <line x1="952" y1="390" x2="1204" y2="390" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="952" y="434" font-size="40" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#17191C">1,947</text>
+    <text x="952" y="463.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">倒排索引键</text>
+    <line x1="680" y1="482" x2="932" y2="482" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="680" y="526" font-size="40" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#17191C">2,020</text>
+    <text x="680" y="555.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">知识点词条</text>
+    <line x1="952" y1="482" x2="1204" y2="482" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="952" y="526" font-size="40" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#17191C">38</text>
+    <text x="952" y="555.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">同义词组</text>
+    <text x="72" y="621.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69" data-pptx-reflow-width="560">索引一次构建，运行时只读；检索走 search 子命令，<tspan x="72" dy="27" data-paragraph-join-space="0">不直接读 800KB JSON。</tspan></text>
+    <text x="680" y="621.3" font-size="18" text-anchor="start" font-weight="normal" font-style="italic" fill="#B93A24">官方答案：17 年 × 40 题，逐题视觉核验。</text>
+  </g>
+  <g id="footer-07" data-pptx-role="footer" data-pptx-bounds="72 679 936 14.4">
+    <rect x="72" y="684" width="6" height="6" fill="#B93A24" stroke="none" />
+    <text x="86" y="689.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">408-mentor / WeatherCore/408</text>
+    <text x="1008" y="689.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">07 / 13</text>
+  </g>
+</svg>

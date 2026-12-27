@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Noto Sans SC">
+  <defs>
+    <filter id="shadow-1">
+      <feDropShadow dx="0" dy="10" stdDeviation="24" flood-color="#000000" flood-opacity="0.1" />
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="#F7F4EC" />
+  <line x1="44" y1="0" x2="44" y2="720" fill="none" stroke="#B93A24" stroke-width="1.1" stroke-opacity="0.16" id="rule-1" data-pptx-role="decoration" />
+  <g id="proof-copy" data-pptx-bounds="64 58 545.6 558.4" text-anchor="start">
+    <text x="72" y="70.75" font-size="15" font-family="Consolas" letter-spacing="1.4" font-weight="bold" font-style="normal" fill="#B93A24">11 / THE PROOF</text>
+    <text x="72" y="136.8" font-size="48" font-family="Noto Serif SC" font-weight="normal" font-style="normal" fill="#17191C">可验证的工程，<tspan x="72" dy="63.36" data-paragraph-soft-break="0" data-paragraph-line-break="1">不是一句「我测过」。</tspan></text>
+    <text x="64" y="355.5" font-size="150" font-family="Noto Serif SC" letter-spacing="-2" font-weight="bold" font-style="normal" fill="#B93A24">31/31</text>
+    <text x="72" y="422.7" font-size="22" font-weight="normal" font-style="normal" fill="#17191C">项冒烟测试全部通过</text>
+    <text x="72" y="471.6" font-size="16" font-weight="normal" font-style="normal" fill="#3E4247">画像 / 弱项 / 并发 / 索引 / 裁剪 / 检索 / 同义扩展</text>
+    <text x="72" y="608.7" font-size="22" font-family="Noto Serif SC" font-weight="normal" font-style="italic" fill="#B93A24">不是「应该能跑」。是每一项都有输出。</text>
+  </g>
+  <g id="proof-code" data-pptx-bounds="659.6 119.6 548.8 451.2">
+    <rect x="660" y="120" width="548" height="250" fill="#FFFFFF" stroke="#D7D0C2" stroke-width="0.8" filter="url(#shadow-1)" />
+    <rect x="660" y="120" width="4" height="250" fill="#B93A24" stroke="none" />
+    <text x="684" y="147.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="0.5" font-weight="bold" font-style="normal" fill="#B93A24">smoke-test.js / 真实输出（节选）</text>
+    <text x="684" y="183.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C"><tspan x="684" dy="0"><tspan fill="#2F5D8A" font-weight="bold">PASS</tspan><tspan>: init 创建 review 等级画像</tspan></tspan><tspan x="684" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#2F5D8A" font-weight="bold">PASS</tspan><tspan>: --correct True 被拒绝并报错</tspan></tspan><tspan x="684" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#2F5D8A" font-weight="bold">PASS</tspan><tspan>: 5 条并发 update-question 全部成功</tspan></tspan><tspan x="684" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#2F5D8A" font-weight="bold">PASS</tspan><tspan>: 并发写入的 5 条记录全部落盘</tspan></tspan><tspan x="684" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#2F5D8A" font-weight="bold">PASS</tspan><tspan>: questionLog 超限归档（2000 + 51）</tspan></tspan><tspan x="684" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#2F5D8A" font-weight="bold">PASS</tspan><tspan>: clip 覆盖率 ≥ 99%（实际 798/799）</tspan></tspan><tspan x="684" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#2F5D8A" font-weight="bold">PASS</tspan><tspan>: --syn 同义扩展扩大召回（快排 1 → 13 条）</tspan></tspan></text>
+    <line x1="660" y1="394" x2="1208" y2="394" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="660" y="428.65" font-size="29" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#17191C">680</text>
+    <text x="860" y="425.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247">17 × 40 个选择题答案，逐题视觉核验</text>
+    <line x1="660" y1="460" x2="1208" y2="460" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="660" y="494.65" font-size="29" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#17191C">111</text>
+    <text x="860" y="491.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247">个综合题答案页码预定位</text>
+    <line x1="660" y1="526" x2="1208" y2="526" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="660" y="560.65" font-size="29" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#17191C">99.87%</text>
+    <text x="860" y="557.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247">单题裁剪覆盖（798 / 799）</text>
+  </g>
+  <g id="footer-12" data-pptx-role="footer" data-pptx-bounds="72 679 936 14.4">
+    <rect x="72" y="684" width="6" height="6" fill="#B93A24" stroke="none" />
+    <text x="86" y="689.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">408-mentor / WeatherCore/408</text>
+    <text x="1008" y="689.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">12 / 13</text>
+  </g>
+</svg>

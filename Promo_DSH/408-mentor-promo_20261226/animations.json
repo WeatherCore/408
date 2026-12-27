@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.4
+    },
+    "animation": {
+      "effect": "none",
+      "trigger": "with-previous"
+    }
+  },
+  "slides": {
+    "01_cover": {
+      "groups": {
+        "cover-papers": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.55 }
+          ]
+        },
+        "cover-type": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.15, "duration": 0.55 }
+          ]
+        },
+        "cover-note": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 3, "trigger": "with-previous", "delay": 0.30, "duration": 0.50 }
+          ]
+        }
+      }
+    },
+    "02_gap": {
+      "groups": {
+        "gap-copy": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.50 }
+          ]
+        },
+        "gap-symptoms": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.18, "duration": 0.50 }
+          ]
+        },
+        "gap-close": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 3, "trigger": "with-previous", "delay": 0.32, "duration": 0.45 }
+          ]
+        }
+      }
+    },
+    "03_mentor": {
+      "groups": {
+        "mentor-copy": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.50 }
+          ]
+        },
+        "mentor-compare": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.18, "duration": 0.50 }
+          ]
+        }
+      }
+    },
+    "04_lesson": {
+      "groups": {
+        "lesson-copy": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.50 }
+          ]
+        },
+        "lesson-plan": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.18, "duration": 0.55 }
+          ]
+        }
+      }
+    },
+    "05_questions": {
+      "groups": {
+        "question-copy": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.50 }
+          ]
+        },
+        "question-clips": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.18, "duration": 0.55 }
+          ]
+        }
+      }
+    },
+    "06_archive": {
+      "groups": {
+        "archive-copy": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.50 }
+          ]
+        },
+        "archive-dots": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.18, "duration": 0.55 }
+          ]
+        }
+      }
+    },
+    "07_engine": {
+      "groups": {
+        "engine-copy": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.60 }
+          ]
+        }
+      }
+    },
+    "08_signals": {
+      "groups": {
+        "signals-copy": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.50 }
+          ]
+        },
+        "signals-rows": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.18, "duration": 0.55 }
+          ]
+        }
+      }
+    },
+    "09_memory": {
+      "groups": {
+        "memory-copy": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.50 }
+          ]
+        },
+        "memory-code": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.18, "duration": 0.55 }
+          ]
+        }
+      }
+    },
+    "10_map": {
+      "groups": {
+        "map-copy": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.50 }
+          ]
+        },
+        "map": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.16, "duration": 0.55 }
+          ]
+        },
+        "map-list": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 3, "trigger": "with-previous", "delay": 0.28, "duration": 0.55 }
+          ]
+        }
+      }
+    },
+    "11_subjects": {
+      "groups": {
+        "subjects-copy": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.50 }
+          ]
+        },
+        "subjects-grid": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.18, "duration": 0.55 }
+          ]
+        }
+      }
+    },
+    "12_proof": {
+      "groups": {
+        "proof-copy": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.50 }
+          ]
+        },
+        "proof-code": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.18, "duration": 0.55 }
+          ]
+        }
+      }
+    },
+    "13_closing": {
+      "groups": {
+        "closing-copy": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.55 }
+          ]
+        },
+        "closing-mark": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.18, "duration": 0.60 }
+          ]
+        }
+      }
+    }
+  }
+}

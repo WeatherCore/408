@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <defs>
+    <filter id="shadow-1">
+      <feDropShadow dx="0" dy="10" stdDeviation="24" flood-color="#000000" flood-opacity="0.1" />
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="#F7F4EC" />
+  <line x1="44" y1="0" x2="44" y2="720" fill="none" stroke="#B93A24" stroke-width="1.1" stroke-opacity="0.16" id="rule-1" data-pptx-role="decoration" />
+  <g id="gap-copy" data-pptx-bounds="72 58 714.56 474.4" text-anchor="start">
+    <text x="72" y="70.75" font-size="15" font-family="Consolas" letter-spacing="1.4" font-weight="bold" font-style="normal" fill="#B93A24">01 / THE GAP</text>
+    <text x="72" y="161.3" font-size="58" font-family="Noto Serif SC" font-weight="bold" font-style="normal" fill="#17191C"><tspan x="72" dy="0"><tspan>刷题能查漏。</tspan></tspan><tspan x="72" dy="75.4" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan>查完缺的那块，</tspan><tspan fill="#B93A24">谁来补？</tspan></tspan></text>
+    <text x="72" y="339.85" font-size="21" font-weight="normal" font-style="normal" fill="#3E4247" data-pptx-reflow-width="552">408 从来不缺题。缺的是有人把「为什么这样、怎么<tspan x="72" dy="34.02" data-paragraph-join-space="0">考、坑在哪」讲清楚。</tspan></text>
+    <text x="72" y="522.95" font-size="27" font-weight="normal" font-style="italic" fill="#B93A24">缺的不是题量，是理解。</text>
+  </g>
+  <g id="gap-symptoms" data-pptx-bounds="759.6 131.6 448.8 444.8">
+    <line x1="760" y1="132" x2="1208" y2="132" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="760" y="165.05" font-size="13" font-family="Consolas" text-anchor="start" letter-spacing="0.6" font-weight="bold" font-style="normal" fill="#B93A24">01</text>
+    <text x="812" y="168.65" font-size="29" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#17191C">背下了结论</text>
+    <text x="812" y="207.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">却说不清为什么</text>
+    <line x1="760" y1="280" x2="1208" y2="280" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="760" y="313.05" font-size="13" font-family="Consolas" text-anchor="start" letter-spacing="0.6" font-weight="bold" font-style="normal" fill="#B93A24">02</text>
+    <text x="812" y="316.65" font-size="29" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#17191C">换个问法</text>
+    <text x="812" y="355.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">就不会了</text>
+    <line x1="760" y1="428" x2="1208" y2="428" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="760" y="461.05" font-size="13" font-family="Consolas" text-anchor="start" letter-spacing="0.6" font-weight="bold" font-style="normal" fill="#B93A24">03</text>
+    <text x="812" y="464.65" font-size="29" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#17191C">四科各学各的</text>
+    <text x="812" y="503.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">综合题一考就散</text>
+    <line x1="760" y1="576" x2="1208" y2="576" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+  </g>
+  <g id="gap-close" data-pptx-bounds="760 602 298.41 21.6">
+    <text x="760" y="617.3" font-size="18" text-anchor="start" font-weight="normal" font-style="italic" fill="#B93A24">这就是 408-mentor 要补的那块。</text>
+  </g>
+  <g id="footer-02" data-pptx-role="footer" data-pptx-bounds="72 679 936 14.4">
+    <rect x="72" y="684" width="6" height="6" fill="#B93A24" stroke="none" />
+    <text x="86" y="689.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">408-mentor / WeatherCore/408</text>
+    <text x="1008" y="689.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">02 / 13</text>
+  </g>
+</svg>

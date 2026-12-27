@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Noto Sans SC">
+  <defs>
+    <filter id="shadow-1">
+      <feDropShadow dx="0" dy="12" stdDeviation="26" flood-color="#000000" flood-opacity="0.12" />
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="#F7F4EC" />
+  <line x1="44" y1="0" x2="44" y2="720" fill="none" stroke="#B93A24" stroke-width="1.1" stroke-opacity="0.16" id="rule-1" data-pptx-role="decoration" />
+  <g id="lesson-copy" data-pptx-bounds="64 58 473.92 552.4">
+    <text x="72" y="72.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1.4" font-weight="bold" font-style="normal" fill="#B93A24">03 / THE LESSON</text>
+    <text x="72" y="156.2" font-size="52" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">一堂课，<tspan x="72" dy="67.6" data-paragraph-soft-break="0" data-paragraph-line-break="1">从一句人话开始。</tspan></text>
+    <text x="72" y="298.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247" data-pptx-reflow-width="500">不是把百科倒给你，而是按认知顺序展开：先抓住本<tspan x="72" dy="31.35" data-paragraph-join-space="0">质，再给原理、易错、考点，最后用一道题检验。</tspan></text>
+    <text x="92" y="484.1" font-size="26" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="italic" fill="#17191C">虚拟内存就像酒店的<tspan x="92" dy="39" data-paragraph-soft-break="0" data-paragraph-line-break="1">「礼宾代客泊车」。</tspan></text>
+    <rect x="64" y="462" width="2.2" height="63.7" fill="#B93A24" stroke="none" />
+    <text x="92" y="604.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="0.4" font-weight="normal" font-style="normal" fill="#6B6C69">—— 408-mentor 初学模式</text>
+  </g>
+  <g id="lesson-plan" data-pptx-bounds="639.6 79.6 568.8 580.8">
+    <rect x="640" y="80" width="568" height="580" fill="#FFFFFF" stroke="#D7D0C2" stroke-width="0.8" filter="url(#shadow-1)" />
+    <line x1="666" y1="118" x2="666" y2="632" fill="none" stroke="#B93A24" stroke-width="1" stroke-opacity="0.38" />
+    <text x="688" y="114.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#B93A24">LESSON PLAN / 渐进式展开</text>
+    <text x="950" y="636.45" font-size="17" font-family="Noto Serif SC" text-anchor="end" font-weight="normal" font-style="italic" fill="#B93A24" transform="rotate(-2 892.66 632.2)">骨架不是枷锁</text>
+    <line x1="700" y1="154" x2="700" y2="500" fill="none" stroke="#B93A24" stroke-width="1.4" stroke-opacity="0.42" />
+    <circle cx="700" cy="164" r="4.2" fill="#B93A24" stroke="none" />
+    <text x="718" y="165.05" font-size="13" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#B93A24">01</text>
+    <text x="754" y="166.4" font-size="24" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">一句话直觉</text>
+    <text x="754" y="195.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">先让你抓住本质</text>
+    <circle cx="700" cy="234" r="4.2" fill="#B93A24" stroke="none" />
+    <text x="718" y="235.05" font-size="13" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#B93A24">02</text>
+    <text x="754" y="236.4" font-size="24" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">原理深讲</text>
+    <text x="754" y="265.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">按水平调深度</text>
+    <circle cx="700" cy="304" r="4.2" fill="#B93A24" stroke="none" />
+    <text x="718" y="305.05" font-size="13" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#B93A24">03</text>
+    <text x="754" y="306.4" font-size="24" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">易错辨析</text>
+    <text x="754" y="335.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">把坑提前指出来</text>
+    <circle cx="700" cy="374" r="4.2" fill="#B93A24" stroke="none" />
+    <text x="718" y="375.05" font-size="13" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#B93A24">04</text>
+    <text x="754" y="376.4" font-size="24" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">考点定位</text>
+    <text x="754" y="405.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">知道怎么考</text>
+    <circle cx="700" cy="444" r="4.2" fill="#B93A24" stroke="none" />
+    <text x="718" y="445.05" font-size="13" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#B93A24">05</text>
+    <text x="754" y="446.4" font-size="24" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">来道题试试</text>
+    <text x="754" y="475.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">真题优先，四选项逐一解析</text>
+    <line x1="700" y1="526" x2="700" y2="624" fill="none" stroke="#2F5D8A" stroke-width="1.2" stroke-dasharray="4 4" stroke-opacity="0.38" />
+    <text x="754" y="528.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1" font-weight="bold" font-style="normal" fill="#2F5D8A">追问才展开</text>
+    <text x="754" y="565" font-size="20" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">细节展开</text>
+    <text x="754" y="607" font-size="20" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">代码 / 图示</text>
+    <line x1="688" y1="506" x2="1180" y2="506" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+  </g>
+  <g id="footer-04" data-pptx-role="footer" data-pptx-bounds="72 679 936 14.4">
+    <rect x="72" y="684" width="6" height="6" fill="#B93A24" stroke="none" />
+    <text x="86" y="689.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">408-mentor / WeatherCore/408</text>
+    <text x="1008" y="689.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">04 / 13</text>
+  </g>
+</svg>

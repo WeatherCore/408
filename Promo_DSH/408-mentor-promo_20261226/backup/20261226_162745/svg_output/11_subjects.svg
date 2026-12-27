@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F7F4EC" />
+  <line x1="44" y1="0" x2="44" y2="720" fill="none" stroke="#B93A24" stroke-width="1.1" stroke-opacity="0.16" id="rule-1" data-pptx-role="decoration" />
+  <g id="subjects-copy" data-pptx-bounds="72 58 712.03 123.6" font-style="normal" text-anchor="start">
+    <text x="72" y="70.75" font-size="15" font-family="Consolas" letter-spacing="1.4" font-weight="bold" fill="#B93A24">10 / FOUR SUBJECTS</text>
+    <text x="72" y="136.8" font-size="48" font-family="Noto Serif SC" font-weight="bold" fill="#17191C">四科，四套讲法。</text>
+    <text x="72" y="175.3" font-size="18" font-weight="normal" fill="#3E4247">数据结构给 C 代码，计组给 ASCII 结构图，操作系统给状态机，网络给协议流程。</text>
+  </g>
+  <g id="subjects-grid" data-pptx-bounds="71.6 199.6 1136.8 465.6">
+    <line x1="630" y1="200" x2="630" y2="660" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <line x1="72" y1="430" x2="1208" y2="430" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="72" y="240.3" font-size="38" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#2F5D8A">DS</text>
+    <text x="158" y="236.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247">数据结构</text>
+    <text x="72" y="269.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">C 代码 + 复杂度对比</text>
+    <rect x="72" y="282" width="540" height="112" fill="#FFFFFF" stroke="#D7D0C2" stroke-width="0.8" />
+    <rect x="72" y="282" width="4" height="112" fill="#2F5D8A" stroke="none" />
+    <text x="88" y="311.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">while (l &lt;= r) {<tspan x="88" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1">int m = (l + r) / 2;</tspan><tspan x="88" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1">if (a[m] == x) return m;</tspan></text>
+    <text x="72" y="419.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">讲执行过程，不只讲定义</text>
+    <text x="660" y="240.3" font-size="38" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#B93A24">CO</text>
+    <text x="746" y="236.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247">计算机组成原理</text>
+    <text x="660" y="269.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">ASCII 结构图 + 数据通路</text>
+    <rect x="660" y="282" width="548" height="112" fill="#FFFFFF" stroke="#D7D0C2" stroke-width="0.8" />
+    <rect x="660" y="282" width="4" height="112" fill="#B93A24" stroke="none" />
+    <text x="676" y="311.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">CPU --VA--&gt; MMU --PA--&gt; 主存<tspan x="676" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1">|</tspan><tspan x="676" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1">TLB / 页表</tspan></text>
+    <text x="660" y="419.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">推演信号流动，不只背结构</text>
+    <text x="72" y="480.3" font-size="38" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#2E6B62">OS</text>
+    <text x="158" y="476.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247">操作系统</text>
+    <text x="72" y="509.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">状态机 + PV 操作推演</text>
+    <rect x="72" y="522" width="540" height="112" fill="#FFFFFF" stroke="#D7D0C2" stroke-width="0.8" />
+    <rect x="72" y="522" width="4" height="112" fill="#2E6B62" stroke="none" />
+    <text x="88" y="551.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">运行 --时间片--&gt; 就绪<tspan x="88" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1">^ |</tspan><tspan x="88" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1">+--- 被调度 -----+</tspan></text>
+    <text x="72" y="659.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">推演状态转换，不只背定义</text>
+    <text x="660" y="480.3" font-size="38" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#8F5E22">NET</text>
+    <text x="746" y="476.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247">计算机网络</text>
+    <text x="660" y="509.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">协议流程 + 报文格式</text>
+    <rect x="660" y="522" width="548" height="112" fill="#FFFFFF" stroke="#D7D0C2" stroke-width="0.8" />
+    <rect x="660" y="522" width="4" height="112" fill="#8F5E22" stroke="none" />
+    <text x="676" y="551.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">SYN ------&gt;<tspan x="676" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1">&lt;------ SYN + ACK</tspan><tspan x="676" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1">ACK ------&gt;</tspan></text>
+    <text x="660" y="659.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">逐层推演，不只记端口</text>
+  </g>
+  <g id="footer-11" data-pptx-role="footer" data-pptx-bounds="72 679 936 14.4">
+    <rect x="72" y="684" width="6" height="6" fill="#B93A24" stroke="none" />
+    <text x="86" y="689.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">408-mentor / WeatherCore/408</text>
+    <text x="1008" y="689.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">11 / 13</text>
+  </g>
+</svg>

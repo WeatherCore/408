@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "hashes": {
+    "svg_output/01_cover.svg": "5ad4d872fb65c95b81ec17d93784e8e1825a836cc3a719f3d387a3e3f7ca5755",
+    "svg_output/02_gap.svg": "9feafef747e51decb4bf82ff587e3907c0297dbe85a9eafb6781555026fbc093",
+    "svg_output/03_mentor.svg": "dc5b11eba102ee19e102496803e676cd289a161418bc6e94af01d498159b115b",
+    "svg_output/04_lesson.svg": "57c6841da0657966633f0d5eb681a1a6fd744589fd701b297a188aa9c04ffe8a",
+    "svg_output/05_questions.svg": "8709c4f8c95a3ac0ee2fd583539a176fd3b4a0dec656a78a99c7c91cb28d0a74",
+    "svg_output/06_archive.svg": "54add7c1e3d79603729748951d8c114893a7731df6f64d24132bd61d5cff9d63",
+    "svg_output/07_engine.svg": "1544d0d86b327feb1ccb865cf28975f1ec94158310065db6ce717c38d2a906d6",
+    "svg_output/08_signals.svg": "df2cc1f0df30080d1354f1c5e42b6d704355347feea98af2d268f014ebd447e5",
+    "svg_output/09_memory.svg": "8a24fe08e2145ef3112373c32ee20089842b68e727c849888f89cf2b998456be",
+    "svg_output/10_map.svg": "84c8c66de41c4e562410906cd8e1c62877c786adf5ee877290b3bee71036577c",
+    "svg_output/11_subjects.svg": "3f81ea1fb78fd9851ccaf86669c7db6367d5449e256d2606817ed83a371d9952",
+    "svg_output/12_proof.svg": "9b5c28595960e752b41361128238c25f56658ad564716405fd2262fce64581e6",
+    "svg_output/13_closing.svg": "bbb559daab052e456b54b4e2ae257cecca210c04d474848d243fa75b0df6c3c6"
+  }
+}

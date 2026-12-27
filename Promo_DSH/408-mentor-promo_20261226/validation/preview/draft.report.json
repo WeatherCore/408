@@ -1,0 +1,250 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed",
+  "output": {
+    "path": "D:\\1\\408\\Promo_DSH\\408-mentor-promo_20261226\\validation\\preview\\draft.pptx",
+    "bytes": 276137
+  },
+  "source": {
+    "svg_slide_count": 13,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "fa22b0f2ddc144aa2ba0befca9268e8d76fdc4643967427332cf1fb038a7046a",
+      "file_count": 13,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "5ad4d872fb65c95b81ec17d93784e8e1825a836cc3a719f3d387a3e3f7ca5755"
+        },
+        {
+          "file": "02_gap.svg",
+          "sha256": "9feafef747e51decb4bf82ff587e3907c0297dbe85a9eafb6781555026fbc093"
+        },
+        {
+          "file": "03_mentor.svg",
+          "sha256": "dc5b11eba102ee19e102496803e676cd289a161418bc6e94af01d498159b115b"
+        },
+        {
+          "file": "04_lesson.svg",
+          "sha256": "57c6841da0657966633f0d5eb681a1a6fd744589fd701b297a188aa9c04ffe8a"
+        },
+        {
+          "file": "05_questions.svg",
+          "sha256": "8709c4f8c95a3ac0ee2fd583539a176fd3b4a0dec656a78a99c7c91cb28d0a74"
+        },
+        {
+          "file": "06_archive.svg",
+          "sha256": "54add7c1e3d79603729748951d8c114893a7731df6f64d24132bd61d5cff9d63"
+        },
+        {
+          "file": "07_engine.svg",
+          "sha256": "1544d0d86b327feb1ccb865cf28975f1ec94158310065db6ce717c38d2a906d6"
+        },
+        {
+          "file": "08_signals.svg",
+          "sha256": "df2cc1f0df30080d1354f1c5e42b6d704355347feea98af2d268f014ebd447e5"
+        },
+        {
+          "file": "09_memory.svg",
+          "sha256": "8a24fe08e2145ef3112373c32ee20089842b68e727c849888f89cf2b998456be"
+        },
+        {
+          "file": "10_map.svg",
+          "sha256": "84c8c66de41c4e562410906cd8e1c62877c786adf5ee877290b3bee71036577c"
+        },
+        {
+          "file": "11_subjects.svg",
+          "sha256": "3f81ea1fb78fd9851ccaf86669c7db6367d5449e256d2606817ed83a371d9952"
+        },
+        {
+          "file": "12_proof.svg",
+          "sha256": "9b5c28595960e752b41361128238c25f56658ad564716405fd2262fce64581e6"
+        },
+        {
+          "file": "13_closing.svg",
+          "sha256": "bbb559daab052e456b54b4e2ae257cecca210c04d474848d243fa75b0df6c3c6"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 13,
+    "notes": 13,
+    "masters": 1,
+    "layouts": 1,
+    "charts": 0,
+    "tables": 0,
+    "workbooks": 0
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "passed",
+    "quality_warnings": "passed",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "D:\\1\\408\\Promo_DSH\\408-mentor-promo_20261226\\validation\\svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "canonical_authoring": true,
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "fa22b0f2ddc144aa2ba0befca9268e8d76fdc4643967427332cf1fb038a7046a",
+      "file_count": 13,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "5ad4d872fb65c95b81ec17d93784e8e1825a836cc3a719f3d387a3e3f7ca5755"
+        },
+        {
+          "file": "02_gap.svg",
+          "sha256": "9feafef747e51decb4bf82ff587e3907c0297dbe85a9eafb6781555026fbc093"
+        },
+        {
+          "file": "03_mentor.svg",
+          "sha256": "dc5b11eba102ee19e102496803e676cd289a161418bc6e94af01d498159b115b"
+        },
+        {
+          "file": "04_lesson.svg",
+          "sha256": "57c6841da0657966633f0d5eb681a1a6fd744589fd701b297a188aa9c04ffe8a"
+        },
+        {
+          "file": "05_questions.svg",
+          "sha256": "8709c4f8c95a3ac0ee2fd583539a176fd3b4a0dec656a78a99c7c91cb28d0a74"
+        },
+        {
+          "file": "06_archive.svg",
+          "sha256": "54add7c1e3d79603729748951d8c114893a7731df6f64d24132bd61d5cff9d63"
+        },
+        {
+          "file": "07_engine.svg",
+          "sha256": "1544d0d86b327feb1ccb865cf28975f1ec94158310065db6ce717c38d2a906d6"
+        },
+        {
+          "file": "08_signals.svg",
+          "sha256": "df2cc1f0df30080d1354f1c5e42b6d704355347feea98af2d268f014ebd447e5"
+        },
+        {
+          "file": "09_memory.svg",
+          "sha256": "8a24fe08e2145ef3112373c32ee20089842b68e727c849888f89cf2b998456be"
+        },
+        {
+          "file": "10_map.svg",
+          "sha256": "84c8c66de41c4e562410906cd8e1c62877c786adf5ee877290b3bee71036577c"
+        },
+        {
+          "file": "11_subjects.svg",
+          "sha256": "3f81ea1fb78fd9851ccaf86669c7db6367d5449e256d2606817ed83a371d9952"
+        },
+        {
+          "file": "12_proof.svg",
+          "sha256": "9b5c28595960e752b41361128238c25f56658ad564716405fd2262fce64581e6"
+        },
+        {
+          "file": "13_closing.svg",
+          "sha256": "bbb559daab052e456b54b4e2ae257cecca210c04d474848d243fa75b0df6c3c6"
+        }
+      ]
+    },
+    "summary": {
+      "total": 13,
+      "passed": 13,
+      "warnings": 0,
+      "errors": 0,
+      "file_errors": 0,
+      "file_warnings": 0,
+      "project_errors": 0,
+      "project_warnings": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 0,
+        "issues": []
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Consolas",
+        "Microsoft YaHei",
+        "Noto Serif SC"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": []
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 4,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "kiosk": false,
+    "transition": {
+      "effect": "fade",
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.2,
+      "trigger": "with-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": null,
+  "conversion_trace_path": null,
+  "warning_summaries": []
+}

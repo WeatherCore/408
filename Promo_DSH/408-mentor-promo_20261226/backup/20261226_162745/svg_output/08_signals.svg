@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F7F4EC" />
+  <line x1="44" y1="0" x2="44" y2="720" fill="none" stroke="#B93A24" stroke-width="1.1" stroke-opacity="0.16" id="rule-1" data-pptx-role="decoration" />
+  <g id="signals-copy" data-pptx-bounds="72 58 496.08 331.3" text-anchor="start">
+    <text x="72" y="70.75" font-size="15" font-family="Consolas" letter-spacing="1.4" font-weight="bold" font-style="normal" fill="#B93A24">07 / THREE SIGNALS</text>
+    <text x="72" y="156.2" font-size="52" font-family="Noto Serif SC" font-weight="bold" font-style="normal" fill="#17191C">不因一道题，<tspan x="72" dy="68.64" data-paragraph-soft-break="0" data-paragraph-line-break="1">重新定义一个人。</tspan></text>
+    <text x="72" y="288.1" font-size="26" font-weight="normal" font-style="italic" fill="#B93A24">但会因一道错题，换个讲法。</text>
+    <text x="72" y="353.3" font-size="18" font-weight="normal" font-style="normal" fill="#3E4247" data-pptx-reflow-width="500">水平标签只由自声明和措辞修正；做题表现只在当前知识点<tspan x="72" dy="29.7" data-paragraph-join-space="0">闭环内调节教学。</tspan></text>
+  </g>
+  <g id="signals-rows" data-pptx-bounds="640 119.6 568.4 486">
+    <line x1="660" y1="120" x2="1208" y2="120" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="660" y="145.05" font-size="13" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#B93A24">01</text>
+    <text x="720" y="150.95" font-size="27" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#17191C">用户自声明</text>
+    <text x="720" y="184.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">整体水平标签</text>
+    <text x="720" y="220.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247">最高优先级 · 设标签</text>
+    <line x1="660" y1="262" x2="1208" y2="262" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="660" y="287.05" font-size="13" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#B93A24">02</text>
+    <text x="720" y="292.95" font-size="27" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#17191C">问题措辞</text>
+    <text x="720" y="326.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">温和修正标签</text>
+    <text x="720" y="362.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247">中优先级 · 调标签</text>
+    <rect x="640" y="404" width="568" height="142" fill="#F1DDD6" stroke="none" />
+    <rect x="640" y="404" width="4" height="142" fill="#B93A24" stroke="none" />
+    <line x1="660" y1="404" x2="1208" y2="404" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="660" y="443.05" font-size="13" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#A83422">03</text>
+    <text x="720" y="448.95" font-size="27" font-family="Noto Serif SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#17191C">做题表现</text>
+    <text x="720" y="482.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247">当前知识点闭环</text>
+    <text x="720" y="518.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247">局部 · 只改教法，不改标签</text>
+    <line x1="660" y1="546" x2="1208" y2="546" fill="none" stroke="#D7D0C2" stroke-width="0.8" stroke-opacity="1" />
+    <text x="660" y="599.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#B93A24">连错 2 题 → 换讲法 · 降深度 · 降题难度</text>
+  </g>
+  <g id="footer-08" data-pptx-role="footer" data-pptx-bounds="72 679 936 14.4">
+    <rect x="72" y="684" width="6" height="6" fill="#B93A24" stroke="none" />
+    <text x="86" y="689.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">408-mentor / WeatherCore/408</text>
+    <text x="1008" y="689.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">08 / 13</text>
+  </g>
+</svg>

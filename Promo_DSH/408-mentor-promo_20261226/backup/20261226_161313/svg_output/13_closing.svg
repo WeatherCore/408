@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="ending" font-family="Noto Sans SC">
+  <rect width="1280" height="720" fill="#F7F4EC" />
+  <line x1="44" y1="0" x2="44" y2="720" fill="none" stroke="#B93A24" stroke-width="1.1" stroke-opacity="0.16" id="rule-1" data-pptx-role="decoration" />
+  <g id="closing-copy" data-pptx-bounds="71.6 58 760.8 615.6">
+    <text x="72" y="70.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="1.6" font-weight="bold" font-style="normal" fill="#B93A24">START HERE</text>
+    <text x="72" y="154.2" font-size="52" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">把 17 年真题，<tspan x="72" dy="69.68" data-paragraph-soft-break="0" data-paragraph-line-break="1">变成一位记得住你的老师。</tspan></text>
+    <text x="72" y="287" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247">开源 · MIT License · 即装即用</text>
+    <rect x="72" y="330" width="760" height="142" fill="#FFFFFF" stroke="#D7D0C2" stroke-width="0.8" />
+    <rect x="72" y="330" width="4" height="142" fill="#B93A24" stroke="none" />
+    <text x="92" y="367.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="0.4" font-weight="bold" font-style="normal" fill="#B93A24">在任意 Agent 里说：</text>
+    <text x="92" y="398.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">帮我安装这个 skill：</text>
+    <text x="92" y="437.7" font-size="22" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#2F5D8A">https://github.com/WeatherCore/408</text>
+    <text x="72" y="512.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="0.4" font-weight="normal" font-style="normal" fill="#6B6C69">然后直接问：</text>
+    <text x="72" y="545.3" font-size="18" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">讲一下虚拟内存<tspan x="72" dy="28.8" data-paragraph-soft-break="0" data-paragraph-line-break="1">[os] 页面置换算法有哪些？</tspan><tspan x="72" dy="28.8" data-paragraph-soft-break="0" data-paragraph-line-break="1">我第一次接触，完全不懂 Cache</tspan></text>
+    <use data-icon="simple-icons/github" x="72" y="636" size="22" fill="#17191C" stroke-width="2" />
+    <text x="104" y="646.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">WeatherCore/408</text>
+    <text x="104" y="669.05" font-size="13" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">MIT License · 2026</text>
+  </g>
+  <g id="closing-mark" data-pptx-bounds="836.24 260.05 391.52 324.75">
+    <text x="860" y="439" font-size="180" font-family="Noto Serif SC" text-anchor="start" letter-spacing="-3" font-weight="bold" font-style="normal" fill="#958073">408</text>
+    <ellipse cx="1032" cy="402" rx="186" ry="128" fill="none" stroke="#B93A24" stroke-width="2.4" transform="rotate(-4 1032 402)" />
+    <text x="850" y="576.4" font-size="24" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="italic" fill="#B93A24">不用重新自我介绍。</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Noto Sans SC">
+  <defs>
+    <filter id="shadow-1">
+      <feDropShadow dx="0" dy="10" stdDeviation="24" flood-color="#000000" flood-opacity="0.1" />
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="#F7F4EC" />
+  <line x1="44" y1="0" x2="44" y2="720" fill="none" stroke="#B93A24" stroke-width="1.1" stroke-opacity="0.16" id="rule-1" data-pptx-role="decoration" />
+  <g id="memory-copy" data-pptx-bounds="60 58 491.68 547.6">
+    <text x="72" y="73.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="1.4" font-weight="bold" font-style="normal" fill="#B93A24">08 / MEMORY</text>
+    <text x="72" y="156.2" font-size="52" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">下一次打开对话，<tspan x="72" dy="68.64" data-paragraph-soft-break="0" data-paragraph-line-break="1">它还记得你。</tspan></text>
+    <text x="72" y="279.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247" data-pptx-reflow-width="490">画像写在工作目录的 .408-mentor/profile.json，<tspan x="72" dy="29.7" data-paragraph-join-space="0">换一个窗口，不用重新自我介绍。</tspan></text>
+    <line x1="64" y1="346" x2="64" y2="520" fill="none" stroke="#B93A24" stroke-width="1.2" stroke-opacity="0.38" />
+    <circle cx="64" cy="346" r="4" fill="#B93A24" stroke="none" />
+    <circle cx="64" cy="476" r="4" fill="#B93A24" stroke="none" />
+    <text x="88" y="353.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="1" font-weight="bold" font-style="normal" fill="#B93A24">SESSION 01</text>
+    <text x="88" y="380.15" font-size="19" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">你说：我第一次接触虚拟内存。</text>
+    <text x="88" y="411.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">→ 初始化画像：level = beginner</text>
+    <text x="88" y="483.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="1" font-weight="bold" font-style="normal" fill="#B93A24">SESSION 02</text>
+    <text x="88" y="510.15" font-size="19" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">新窗口，你说：接着讲 TLB。</text>
+    <text x="88" y="541.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">→ 读取画像：知道你的水平与弱项</text>
+    <text x="88" y="599.3" font-size="18" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="italic" fill="#B93A24">回答开头：这个点你最近错得多，我们重点过一遍。</text>
+  </g>
+  <g id="memory-code" data-pptx-bounds="649.6 109.6 558.8 552">
+    <rect x="650" y="110" width="558" height="400" fill="#FFFFFF" stroke="#D7D0C2" stroke-width="0.8" filter="url(#shadow-1)" />
+    <rect x="650" y="110" width="4" height="400" fill="#B93A24" stroke="none" />
+    <text x="674" y="141.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="0.6" font-weight="bold" font-style="normal" fill="#B93A24">profile.json / 示例画像（字段节选）</text>
+    <text x="674" y="176.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C"><tspan x="674" dy="0"><tspan>{</tspan></tspan><tspan x="674" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#2F5D8A">"version"</tspan><tspan>: </tspan><tspan fill="#B93A24">2</tspan><tspan>,</tspan></tspan><tspan x="674" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#2F5D8A">"level"</tspan><tspan>: </tspan><tspan fill="#8F5E22">"review"</tspan><tspan>,</tspan></tspan><tspan x="674" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#2F5D8A">"stats"</tspan><tspan>: {</tspan></tspan><tspan x="674" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#2F5D8A">"totalQuestions"</tspan><tspan>: </tspan><tspan fill="#B93A24">9</tspan><tspan>,</tspan></tspan><tspan x="674" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#2F5D8A">"correct"</tspan><tspan>: </tspan><tspan fill="#B93A24">4</tspan></tspan><tspan x="674" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan>},</tspan></tspan><tspan x="674" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#2F5D8A">"weakTopics"</tspan><tspan>: [</tspan></tspan><tspan x="674" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan>{ </tspan><tspan fill="#2F5D8A">"topic"</tspan><tspan>: </tspan><tspan fill="#8F5E22">"TLB"</tspan><tspan>, </tspan><tspan fill="#2F5D8A">"correctRate"</tspan><tspan>: </tspan><tspan fill="#B93A24">0.25</tspan><tspan> },</tspan></tspan><tspan x="674" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan>{ </tspan><tspan fill="#2F5D8A">"topic"</tspan><tspan>: </tspan><tspan fill="#8F5E22">"页面置换"</tspan><tspan>, </tspan><tspan fill="#2F5D8A">"correctRate"</tspan><tspan>: </tspan><tspan fill="#B93A24">0.33</tspan><tspan> }</tspan></tspan><tspan x="674" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan>]</tspan></tspan><tspan x="674" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan>}</tspan></tspan></text>
+    <text x="674" y="497.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69">示例数据 · 字段节选</text>
+    <text x="650" y="555.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B6C69" data-pptx-reflow-width="548">弱项规则：最近 10 题同一知识点 ≥3 答且正确率 &lt;50% → 入<tspan x="650" dy="28.8" data-paragraph-join-space="0">列；回升自动出列。</tspan></text>
+    <text x="650" y="655.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#2F5D8A">原子写入 + 写锁 + 审计轨迹</text>
+  </g>
+  <g id="footer-09" data-pptx-role="footer" data-pptx-bounds="72 679 936 14.4">
+    <rect x="72" y="684" width="6" height="6" fill="#B93A24" stroke="none" />
+    <text x="86" y="689.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">408-mentor / WeatherCore/408</text>
+    <text x="1008" y="689.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">09 / 13</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Noto Sans SC">
+  <defs>
+    <filter id="shadow-1">
+      <feDropShadow dx="0" dy="12" stdDeviation="26" flood-color="#000000" flood-opacity="0.13" />
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="#F7F4EC" />
+  <line x1="44" y1="0" x2="44" y2="720" fill="none" stroke="#B93A24" stroke-width="1.1" stroke-opacity="0.16" id="rule-1" data-pptx-role="decoration" />
+  <g id="question-copy" data-pptx-bounds="71.6 58 540.8 554.4">
+    <text x="72" y="70.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="1.4" font-weight="bold" font-style="normal" fill="#B93A24">04 / REAL QUESTIONS</text>
+    <text x="72" y="142.8" font-size="48" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">出题，优先从<tspan x="72" dy="62.4" data-paragraph-soft-break="0" data-paragraph-line-break="1">真题库里找。</tspan></text>
+    <text x="72" y="250.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#3E4247" data-pptx-reflow-width="548">17 年真题预构建为倒排索引；命中后裁剪成单题，<tspan x="72" dy="30.78" data-paragraph-join-space="0">避免邻题剧透。</tspan></text>
+    <rect x="72" y="306" width="540" height="86" fill="#FFFFFF" stroke="#D7D0C2" stroke-width="0.8" />
+    <rect x="72" y="306" width="4" height="86" fill="#B93A24" stroke="none" />
+    <text x="92" y="335.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">exam-pdf-loader.js search 虚拟内存 --syn</text>
+    <text x="92" y="367.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#2F5D8A">→ 21 条结果 · 优先近 6 年</text>
+    <text x="72" y="434.625" font-size="12.5" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#B93A24">01</text>
+    <text x="112" y="435.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">单题裁剪，邻题不剧透</text>
+    <text x="72" y="478.625" font-size="12.5" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#B93A24">02</text>
+    <text x="112" y="479.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">四选项逐一解析</text>
+    <text x="72" y="522.625" font-size="12.5" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#B93A24">03</text>
+    <text x="112" y="523.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#17191C">官方解析按需提取</text>
+    <text x="72" y="604.7" font-size="22" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="italic" fill="#B93A24">先让 Skill 讲，再让官方答案补位。</text>
+  </g>
+  <g id="question-clips" data-pptx-bounds="648 98 562 423">
+    <text x="650" y="113.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="0.7" font-weight="bold" font-style="normal" fill="#B93A24">2021 · 操作系统 · 第 28 题</text>
+    <image href="../images/clips/2021_Q28.png" data-pptx-alt="2021 年 408 真题第 28 题，请求分页存储系统选择题" x="650" y="128" width="558" height="194" preserveAspectRatio="xMidYMid meet" filter="url(#shadow-1)" />
+    <rect x="650" y="128" width="558" height="194" fill="none" stroke="#FFFFFF" stroke-width="4" />
+    <text x="830" y="353.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="0.7" font-weight="bold" font-style="normal" fill="#B93A24">2024 · 综合题 · 第 45 题</text>
+    <image href="../images/clips/2024_Q45.png" data-pptx-alt="2024 年 408 真题第 45 题，虚拟存储综合题" x="830" y="368" width="378" height="151" preserveAspectRatio="xMidYMid meet" filter="url(#shadow-1)" />
+    <rect x="830" y="368" width="378" height="151" fill="none" stroke="#FFFFFF" stroke-width="4" />
+    <text x="650" y="401.3" font-size="18" font-family="Noto Serif SC" text-anchor="start" font-weight="normal" font-style="italic" fill="#3E4247">大题也能<tspan x="650" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">完整呈现。</tspan></text>
+  </g>
+  <g id="footer-05" data-pptx-role="footer" data-pptx-bounds="72 679 936 14.4">
+    <rect x="72" y="684" width="6" height="6" fill="#B93A24" stroke="none" />
+    <text x="86" y="689.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">408-mentor / WeatherCore/408</text>
+    <text x="1008" y="689.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.3" font-weight="normal" font-style="normal" fill="#6B6C69">05 / 13</text>
+  </g>
+</svg>
