@@ -14,7 +14,7 @@
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-7C4DFF?style=flat-square)](408-mentor/SKILL.md)
 [![License](https://img.shields.io/badge/License-MIT-1f6feb?style=flat-square)](./LICENSE)
 
-[快速开始](#-快速开始) · [设计哲学](#-设计哲学良师不是搜索引擎) · [核心机制](#-核心机制) · [项目结构](#-项目结构) · [技术亮点](#-技术亮点) · [一图看懂](#-一图看懂)
+[快速开始](#-快速开始) · [设计哲学](#-设计哲学良师不是搜索引擎) · [核心机制](#-核心机制) · [项目结构](#-项目结构) · [技术亮点](#-技术亮点) · [项目介绍 PPT](#-项目介绍-ppt)
 
 </div>
 
@@ -35,40 +35,67 @@
 
 ---
 
-## 📽️ 一图看懂
+## 📽️ 项目介绍 PPT
 
-13 页讲完这个项目：问题是什么、它和搜索引擎差在哪、17 年真题怎么装进教案、以及为什么它不是又一个提示词包。
+13 页，从「为什么刷题还是会忘」讲到三信号、真题闭环、跨科图谱与工程验证。下面逐页展开，**点击图片可查看原图**。
 
-<p align="center">
-  <img src="docs/promo/deck-overview.png" alt="408-mentor 项目介绍 PPT 全 13 页一览" width="100%">
-</p>
+⬇️ [下载 PPTX 源文件](./assets/promo/408-mentor-promo.pptx)　·　PPTX 内含 13 页演讲备注与逐页淡入动画。
 
-> 📊 图中「4740 个知识点词条」是 799 道题的**标注关联总数**（平均每题 5.9 个，去重后 2020 个不同词条）；「281 条术语索引」按「术语 × 科目」登记计数，去重后 235 个术语。
+**01 / 封面** — 把 17 年真题，装进一份会讲「为什么」的教案
 
-📄 [在线预览完整 13 页（PDF）](./docs/promo/408-mentor-promo.pdf)　·　⬇️ [下载 PPTX 源文件](./docs/promo/408-mentor-promo.pptx)
+<img src="assets/promo/slides/01-cover.png" alt="封面：把 2009-2025 共 17 年真题装进一份会讲为什么的教案" width="100%">
 
-<details>
-<summary><b>🖼️ 四张关键页</b>（点击展开）</summary>
+**02 / 问题** — 刷题能查漏，查完缺的那块谁来补
 
-<br>
+<img src="assets/promo/slides/02-gap.png" alt="问题：背下结论、换个问法就不会、四科各学各的，缺的是理解" width="100%">
 
-**① 封面** — 17 年真题，一份会讲「为什么」的教案
+**03 / 良师不是搜索引擎** — 记得住、调得动、看得见全局
 
-<img src="docs/promo/p01-cover.png" alt="封面：把 2009-2025 共 17 年真题装进一份会讲为什么的教案" width="100%">
+<img src="assets/promo/slides/03-mentor.png" alt="408-mentor 与搜索引擎的对比：跨会话学习画像、三信号自适应、跨科知识图谱" width="100%">
 
-**② 真题规模** — 799 题全部可检索，覆盖率与核验状态都能被核查
+**04 / 一堂课的结构** — 五层必出，细节与代码追问才展开
 
-<img src="docs/promo/p05-exam-scale.png" alt="真题规模：799 题、17 年、680 道选择题、119 道综合题，四科分布" width="100%">
+<img src="assets/promo/slides/04-lesson.png" alt="渐进式回答结构：一句话直觉、原理深讲、易错辨析、考点定位、来道题试试" width="100%">
 
-**③ 三条信号** — 每条信号有明确的作用域与优先级，这是「不误判」的关键
+**05 / 真题优先** — 检索、单题裁剪、作答、四选项逐一解析
 
-<img src="docs/promo/p08-three-signals.png" alt="三条信号：用户自声明、问题措辞、做题表现各自的作用域" width="100%">
+<img src="assets/promo/slides/05-questions.png" alt="真题优先出题闭环：2021 年第 28 题与 2024 年第 45 题单题裁剪示例" width="100%">
 
-**④ 可验证的工程** — 不是一个提示词包，指标全部由脚本跑出来
+**06 / 17 年 799 题** — 每年 47 题，四科分布一目了然
 
-<img src="docs/promo/p12-engineering.png" alt="可验证的工程：索引题数、裁剪覆盖、官方答案表、字段卫生、同义扩展召回" width="100%">
+<img src="assets/promo/slides/06-archive.png" alt="真题档案：2009-2025 共 17 年、799 题，DS 218、CO 218、OS 209、NET 154" width="100%">
 
-</details>
+**07 / 工程链路** — 从 PDF 到倒排索引，索引一次构建、运行时只读
+
+<img src="assets/promo/slides/07-engine.png" alt="工程链路：17 年 PDF 经文本提取、按题分割、知识点标注进入倒排索引，含 99.87% 裁剪覆盖等指标" width="100%">
+
+**08 / 三信号** — 标签归标签，教学归教学
+
+<img src="assets/promo/slides/08-signals.png" alt="三信号分层：用户自声明、问题措辞、做题表现各自的作用域与优先级" width="100%">
+
+**09 / 跨会话画像** — 换一个窗口，不用重新自我介绍
+
+<img src="assets/promo/slides/09-memory.png" alt="跨会话学习画像：profile.json 记录水平、统计与 weakTopics，弱项自动入列" width="100%">
+
+**10 / 跨科图谱** — 25+ 联结点，7 个综合题高发套路
+
+<img src="assets/promo/slides/10-map.png" alt="跨科知识图谱：四科联结点与 7 个综合题高发套路" width="100%">
+
+**11 / 四科教法** — C 代码、ASCII 图、状态机、协议流程
+
+<img src="assets/promo/slides/11-subjects.png" alt="四科专属教学风格：数据结构 C 代码、计组 ASCII 结构图、操作系统状态机、网络协议流程" width="100%">
+
+**12 / 工程验证** — 31/31 项冒烟测试，答案逐题视觉核验
+
+<img src="assets/promo/slides/12-proof.png" alt="工程验证：31/31 项冒烟测试通过、680 个选择题答案逐题视觉核验、99.87% 裁剪覆盖" width="100%">
+
+**13 / 开始使用** — 在任意 Agent 里说「帮我安装这个 skill」
+
+<img src="assets/promo/slides/13-closing.png" alt="开始使用：安装命令、示例问题与 GitHub 仓库地址" width="100%">
+
+> 📊 数据口径：2,020 个知识点词条为去重后的数量；4,740 是 799 道题的**标注关联总数**（平均每题 5.9 个）；1,947 是倒排索引键；38 是同义词组；99.87% 是单题裁剪覆盖率（798/799）。
+
+> 需要一张图转发？用 [13 页总览图](./assets/promo/408-mentor-promo-overview.png)。
 
 ---
 ## 🧭 三大支柱
@@ -473,14 +500,24 @@ Skill 会自动识别问题属于哪个科目。想手动限定视角时，在�
 │   └── examples/
 │       └── example-dialogs.md         ← 7 个完整对话示例（覆盖三水平 × 四科目 + 真题官方解析流程）
 │
-└── docs/promo/                        ← 项目介绍 PPT（宣传用，非运行依赖）
-    ├── deck-overview.png              ← 13 页总览图（README「一图看懂」用）
-    ├── p01-cover.png                  ← 单页图：封面
-    ├── p05-exam-scale.png             ← 单页图：真题规模
-    ├── p08-three-signals.png          ← 单页图：三条信号
-    ├── p12-engineering.png            ← 单页图：可验证的工程
-    ├── 408-mentor-promo.pdf           ← 完整 13 页（在线可翻页，含文字层）
-    └── 408-mentor-promo.pptx          ← 完整 13 页 PPTX 源文件
+└── assets/
+    └── promo/                         ← 项目介绍 PPT（宣传用，非运行依赖）
+        ├── 408-mentor-promo-overview.png ← 13 页总览图（分享/社交预览用）
+        ├── 408-mentor-promo.pptx         ← 完整 13 页 PPTX 源文件
+        └── slides/                       ← 13 页单页 PNG（README 逐页展示用）
+            ├── 01-cover.png
+            ├── 02-gap.png
+            ├── 03-mentor.png
+            ├── 04-lesson.png
+            ├── 05-questions.png
+            ├── 06-archive.png
+            ├── 07-engine.png
+            ├── 08-signals.png
+            ├── 09-memory.png
+            ├── 10-map.png
+            ├── 11-subjects.png
+            ├── 12-proof.png
+            └── 13-closing.png
 ```
 
 > 逐文件深度导读见各文件内部注释，核心设计逻辑见 [SKILL.md](408-mentor/SKILL.md)。
