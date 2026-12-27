@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#FAF7F2" />
+  <g id="p03-head" data-pptx-bounds="72 62 813.76 114.4" font-style="normal" text-anchor="start">
+    <text x="72" y="73.9" font-size="14" letter-spacing="1.6" font-weight="bold" fill="#6B4FD8">POSITIONING</text>
+    <text x="72" y="127.7" font-size="42" font-family="Cambria, Microsoft YaHei" font-weight="bold" fill="#1A1714">它是良师，不是搜索引擎</text>
+    <text x="72" y="168.7" font-size="22" font-weight="normal" fill="#4A4540">良师与搜索引擎的差别只有三件事 —— 三个支柱，各自落到具体文件与脚本。</text>
+  </g>
+  <g id="p03-cols" data-pptx-bounds="71.25 192 1137.5 32.75">
+    <text x="360" y="206.75" font-size="15" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#6E665C">搜索引擎</text>
+    <use data-icon="tabler-outline/x" x="780" y="192" size="20" fill="#6B4FD8" stroke-width="2.4" />
+    <text x="806" y="206.75" font-size="15" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#6B4FD8">408-mentor</text>
+    <line x1="72" y1="224" x2="1208" y2="224" fill="none" stroke="#1A1714" stroke-width="1.5" stroke-opacity="1" />
+  </g>
+  <g id="p03-row1" data-pptx-bounds="71.5 241 1137 125.5">
+    <use data-icon="tabler-outline/users" x="72" y="243" size="34" fill="#6B4FD8" stroke-width="1.8" />
+    <text x="118" y="264" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">记得住你</text>
+    <text x="360" y="256.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6E665C">每次对话从零开始，上一次答错的题不再提起</text>
+    <line x1="72" y1="366" x2="1208" y2="366" fill="none" stroke="#E4DDD1" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p03-row2" data-pptx-bounds="71.5 379 1137 125.5">
+    <use data-icon="tabler-outline/adjustments" x="72" y="381" size="34" fill="#6B4FD8" stroke-width="1.8" />
+    <text x="118" y="402" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">调得动教法</text>
+    <text x="360" y="394.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6E665C">千人一面，同一套解释丢给所有人</text>
+    <line x1="72" y1="504" x2="1208" y2="504" fill="none" stroke="#E4DDD1" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p03-row3" data-pptx-bounds="71.5 517 1137 125.5">
+    <use data-icon="tabler-outline/hierarchy-2" x="72" y="519" size="34" fill="#6B4FD8" stroke-width="1.8" />
+    <text x="118" y="540" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">看得见全局</text>
+    <text x="360" y="532.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6E665C" data-pptx-reflow-width="390">只回答你问的那一个点，关联知识靠你自己<tspan x="360" dy="25.2" data-paragraph-join-space="0">想起来</tspan></text>
+    <line x1="72" y1="642" x2="1208" y2="642" fill="none" stroke="#E4DDD1" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p03-takeaway" data-pptx-bounds="72 644 930.01 30">
+    <rect x="72" y="644" width="4" height="30" fill="#6B4FD8" stroke="none" />
+    <text x="90" y="661" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="90" dy="0"><tspan fill="#1A1714" font-weight="bold" font-size="19">它讲的是「为什么这样、怎么考、坑在哪」，而不是「选 C 因为 ABCD」。</tspan><tspan fill="#4A4540" font-size="17"> 最得意的部分：真题驱动。</tspan></tspan></text>
+  </g>
+  <g id="p03-pageno" data-pptx-bounds="1045.28 684 42.72 14.4">
+    <text x="1088" y="694.2" font-size="12" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#6E665C">03 / 12</text>
+  </g>
+</svg>

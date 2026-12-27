@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F5F2EC" />
+  <g id="p10-head" data-pptx-bounds="72 58 689.92 117.2" font-style="normal" text-anchor="start">
+    <text x="72" y="69.9" font-size="14" letter-spacing="2.2" font-weight="bold" fill="#1F3AF0">09 USAGE · 怎么用</text>
+    <text x="72" y="125.1" font-size="46" font-family="Cambria, Microsoft YaHei" font-weight="bold" fill="#111111">直接说话，不用记命令</text>
+    <text x="72" y="167.85" font-size="21" font-weight="normal" fill="#4A4742">自动识别科目，自动判断水平 —— 科目标签、水平信号都是可选项。</text>
+  </g>
+  <g id="p10-tags" data-pptx-bounds="71.5 206 581 64.5">
+    <text x="72" y="216.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">可选 · 科目标签</text>
+    <rect x="72" y="234" width="136" height="36" fill="#FFFFFF" stroke="#111111" stroke-width="1" />
+    <text x="82" y="258" font-size="16" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">[ds]</text>
+    <text x="138" y="258" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">计组</text>
+    <rect x="220" y="234" width="136" height="36" fill="#FFFFFF" stroke="#111111" stroke-width="1" />
+    <text x="230" y="258" font-size="16" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">[co]</text>
+    <text x="286" y="258" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">计组</text>
+    <rect x="368" y="234" width="136" height="36" fill="#FFFFFF" stroke="#111111" stroke-width="1" />
+    <text x="378" y="258" font-size="16" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">[os]</text>
+    <text x="434" y="258" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">计组</text>
+    <rect x="516" y="234" width="136" height="36" fill="#FFFFFF" stroke="#111111" stroke-width="1" />
+    <text x="526" y="258" font-size="16" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">[net]</text>
+    <text x="582" y="258" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">计网</text>
+  </g>
+  <g id="p10-signals" data-pptx-bounds="72 292 538.72 69.2">
+    <text x="72" y="302.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">水平信号 · 这样说就行</text>
+    <circle cx="78" cy="328" r="6" fill="#1F3AF0" stroke="none" />
+    <text x="92" y="330.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">零基础</text>
+    <text x="92" y="355.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">「第一次接触」</text>
+    <circle cx="278" cy="328" r="6" fill="#0C7A70" stroke="none" />
+    <text x="292" y="330.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">复习中</text>
+    <text x="292" y="355.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">「学过但忘了」</text>
+    <circle cx="478" cy="328" r="6" fill="#E23D2E" stroke="none" />
+    <text x="492" y="330.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">冲刺中</text>
+    <text x="492" y="355.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">「考点是什么」</text>
+  </g>
+  <g id="p10-chat" data-pptx-bounds="71.5 392 613 256.5">
+    <text x="72" y="402.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">回答结构示例（实际回答更长）</text>
+    <rect x="334" y="420" width="350" height="46" fill="#111111" stroke="none" />
+    <text x="352" y="449.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF">讲一下虚拟内存的工作原理</text>
+    <rect x="72" y="480" width="612" height="168" fill="#FFFFFF" stroke="#B9B2A6" stroke-width="1" />
+    <rect x="72" y="480" width="4" height="168" fill="#1F3AF0" stroke="none" />
+    <text x="92" y="503.05" font-size="13" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">408-mentor</text>
+    <text x="92" y="534.75" font-size="15" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">直觉</text>
+    <text x="140" y="536.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">常用的住楼上（内存），不常用的搬到楼下（磁盘）</text>
+    <text x="92" y="564.75" font-size="15" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">原理</text>
+    <text x="140" y="566.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">虚拟地址经 MMU 查页表映射，不在内存即缺页中断</text>
+    <text x="92" y="594.75" font-size="15" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">易错</text>
+    <text x="140" y="596.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">「虚拟内存 = 拿硬盘当内存用」是个常见误解</text>
+    <text x="92" y="624.75" font-size="15" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">考点</text>
+    <text x="140" y="626.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">请求分页 · 页面置换 · 抖动（必考章节）</text>
+  </g>
+  <g id="p10-steps" data-pptx-bounds="735.25 206 473.5 422.5">
+    <text x="736" y="216.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">三步开始</text>
+    <line x1="736" y1="230" x2="1208" y2="230" fill="none" stroke="#111111" stroke-width="1.5" stroke-opacity="1" />
+    <text x="736" y="280.9" font-size="34" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">01</text>
+    <text x="792" y="271.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">安装</text>
+    <text x="792" y="304.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">对正在用的 Agent 说「帮我安装这个 skill：」<tspan x="792" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1">再附上仓库地址即可。</tspan></text>
+    <line x1="736" y1="364" x2="1208" y2="364" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="736" y="412.9" font-size="34" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">02</text>
+    <text x="792" y="403.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">初始化 PDF 环境</text>
+    <text x="792" y="436.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742" data-pptx-reflow-width="412">可选、只做一次：在 scripts/pdfcraft 里跑<tspan x="792" dy="25.5" data-paragraph-join-space="1">setup.bat。</tspan><tspan x="792" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1">索引已随仓库提供，开箱即用。</tspan></text>
+    <line x1="736" y1="496" x2="1208" y2="496" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="736" y="544.9" font-size="34" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">03</text>
+    <text x="792" y="535.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">直接提问</text>
+    <text x="792" y="568.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">不需要命令前缀。首次使用会在当前目录<tspan x="792" dy="25.5" data-paragraph-soft-break="0" data-paragraph-line-break="1">自动创建 .408-mentor/profile.json。</tspan></text>
+    <line x1="736" y1="628" x2="1208" y2="628" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p10-pageno" data-pptx-bounds="1065.21 684 52.79 14.4">
+    <text x="1118" y="694.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="bold" font-style="normal" fill="#6B655C">10 / 12</text>
+  </g>
+</svg>

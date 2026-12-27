@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.5" markerHeight="1.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#CFC5B5" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#FAF7F2" />
+  <g id="p08-head" data-pptx-bounds="72 62 936.33 114.4" font-style="normal" text-anchor="start">
+    <text x="72" y="73.9" font-size="14" letter-spacing="1.6" font-weight="bold" fill="#6B4FD8">MEMORY · 跨会话画像</text>
+    <text x="72" y="127.7" font-size="42" font-family="Cambria, Microsoft YaHei" font-weight="bold" fill="#1A1714">换个窗口，它还记得你</text>
+    <text x="72" y="168.7" font-size="22" font-weight="normal" fill="#4A4540">学习画像就是当前目录下的一个小 JSON —— 重启会话不丢档案，不依赖任何云端账户。</text>
+  </g>
+  <g id="p08-json" data-pptx-bounds="71.5 209.5 573 399">
+    <rect x="72" y="210" width="572" height="398" fill="#FFFFFF" stroke="#CFC5B5" stroke-width="1" />
+    <rect x="72" y="210" width="572" height="36" fill="#EEE8DC" stroke="none" />
+    <circle cx="94" cy="228" r="5" fill="#6B4FD8" stroke="none" />
+    <circle cx="112" cy="228" r="5" fill="#0B756C" stroke="none" />
+    <circle cx="130" cy="228" r="5" fill="#9B661A" stroke="none" />
+    <text x="152" y="230.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#4A4540">.408-mentor / profile.json</text>
+    <text x="96" y="276.15" font-size="19" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="96" dy="0"><tspan fill="#4A4540">{</tspan></tspan></text>
+    <text x="96" y="305.15" font-size="19" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="96" dy="0"><tspan fill="#1A1714">"level"</tspan><tspan fill="#4A4540">:</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#1A1714">"review"</tspan><tspan fill="#4A4540">,</tspan></tspan></text>
+    <text x="96" y="334.15" font-size="19" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="96" dy="0"><tspan fill="#1A1714">"levelHistory"</tspan><tspan fill="#4A4540">:</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#4A4540">[</tspan></tspan></text>
+    <text x="96" y="363.15" font-size="19" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="96" dy="0"><tspan fill="#4A4540">{</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#1A1714">"from"</tspan><tspan fill="#4A4540">:</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#1A1714">"beginner"</tspan><tspan fill="#4A4540">,</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#1A1714">"to"</tspan><tspan fill="#4A4540">:</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#1A1714">"review"</tspan><tspan fill="#4A4540">,</tspan></tspan></text>
+    <text x="96" y="392.15" font-size="19" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="96" dy="0"><tspan fill="#1A1714">"reason"</tspan><tspan fill="#4A4540">:</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#1A1714">"user_declared"</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#4A4540">}</tspan></tspan></text>
+    <text x="96" y="421.15" font-size="19" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="96" dy="0"><tspan fill="#4A4540">]</tspan><tspan fill="#4A4540">,</tspan></tspan></text>
+    <text x="96" y="450.15" font-size="19" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="96" dy="0"><tspan fill="#1A1714">"weakTopics"</tspan><tspan fill="#4A4540">:</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#4A4540">[</tspan></tspan></text>
+    <text x="96" y="479.15" font-size="19" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="96" dy="0"><tspan fill="#4A4540">{</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#1A1714">"topic"</tspan><tspan fill="#4A4540">:</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#1A1714">"页面置换"</tspan><tspan fill="#4A4540">,</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#1A1714">"rate"</tspan><tspan fill="#4A4540">:</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#9B661A" font-weight="bold">0.33</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#4A4540">}</tspan></tspan></text>
+    <text x="96" y="508.15" font-size="19" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="96" dy="0"><tspan fill="#4A4540">]</tspan><tspan fill="#4A4540">,</tspan></tspan></text>
+    <text x="96" y="537.15" font-size="19" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="96" dy="0"><tspan fill="#1A1714">"stats"</tspan><tspan fill="#4A4540">:</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#4A4540">{</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#1A1714">"OS"</tspan><tspan fill="#4A4540">:</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#9B661A" font-weight="bold">8</tspan><tspan fill="#4A4540">/</tspan><tspan fill="#9B661A" font-weight="bold">11</tspan><tspan fill="#4A4540"> </tspan><tspan fill="#4A4540">}</tspan></tspan></text>
+    <text x="96" y="566.15" font-size="19" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="96" dy="0"><tspan fill="#4A4540">}</tspan></tspan></text>
+  </g>
+  <g id="p08-props" data-pptx-bounds="676 210 491.92 350.4">
+    <use data-icon="tabler-outline/database" x="676" y="214" size="28" fill="#6B4FD8" stroke-width="1.8" />
+    <text x="718" y="227" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">原子写入</text>
+    <text x="718" y="254.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">临时文件 + rename，并发写入加锁串行，不写坏画像。</text>
+    <use data-icon="tabler-outline/list-check" x="676" y="314" size="28" fill="#6B4FD8" stroke-width="1.8" />
+    <text x="718" y="327" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">自动追踪弱项</text>
+    <text x="718" y="354.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540" data-pptx-reflow-width="482">滑动窗口：同一知识点近 10 题内作答 ≥3 次、正确率<tspan x="718" dy="25.5" data-paragraph-join-space="1">&lt;50%，自动入列。</tspan></text>
+    <use data-icon="tabler-outline/file-text" x="676" y="414" size="28" fill="#6B4FD8" stroke-width="1.8" />
+    <text x="718" y="427" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">留痕可审计</text>
+    <text x="718" y="454.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">每次水平变更写入 levelHistory 与原因，随时回溯。</text>
+    <use data-icon="tabler-outline/shield-check" x="676" y="514" size="28" fill="#6B4FD8" stroke-width="1.8" />
+    <text x="718" y="527" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">全程本地</text>
+    <text x="718" y="554.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">只落在工作目录的 .408-mentor/，已在 .gitignore。</text>
+  </g>
+  <g id="p08-strip" data-pptx-bounds="71.5 621.5 1137 60.9">
+    <line x1="72" y1="622" x2="1208" y2="622" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1" />
+    <text x="72" y="652.75" font-size="15" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#6E665C">什么时候写</text>
+    <text x="192" y="650.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B4FD8">init</text>
+    <text x="192" y="676.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">首次触发静默建档</text>
+    <line x1="435" y1="646" x2="447" y2="646" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <text x="451" y="650.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B4FD8">update-question</text>
+    <text x="451" y="676.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">每题实时写入</text>
+    <line x1="694" y1="646" x2="706" y2="646" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <text x="710" y="650.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B4FD8">update-level</text>
+    <text x="710" y="676.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">水平变更留痕</text>
+    <line x1="953" y1="646" x2="965" y2="646" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <text x="969" y="650.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B4FD8">read</text>
+    <text x="969" y="676.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">下个会话读起</text>
+  </g>
+  <g id="p08-pageno" data-pptx-bounds="1045.28 684 42.72 14.4">
+    <text x="1088" y="694.2" font-size="12" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#6E665C">08 / 12</text>
+  </g>
+</svg>

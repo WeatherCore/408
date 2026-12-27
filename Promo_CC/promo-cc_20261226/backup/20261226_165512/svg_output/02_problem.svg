@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F5F2EC" />
+  <g id="p02-head" data-pptx-bounds="72 58 848.83 117.2" font-style="normal" text-anchor="start">
+    <text x="72" y="69.9" font-size="14" letter-spacing="2.2" font-weight="bold" fill="#1F3AF0">01 PROBLEM · 问题</text>
+    <text x="72" y="125.1" font-size="46" font-family="Cambria, Microsoft YaHei" font-weight="bold" fill="#111111">四本砖头，还互相勾连</text>
+    <text x="72" y="167.85" font-size="21" font-weight="normal" fill="#4A4742">408 考的不是四门孤立科目 —— 一个知识点横跨两三科，单科讲不透，跨科靠自学。</text>
+  </g>
+  <g id="p02-cols" data-pptx-bounds="72 220 940.28 195">
+    <text x="72" y="320.3" font-size="118" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">DS</text>
+    <text x="72" y="373.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">数据结构</text>
+    <text x="72" y="397.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C">一门统考科目</text>
+    <rect x="72" y="412" width="196" height="3" fill="#111111" stroke="none" />
+    <text x="284" y="320.3" font-size="118" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0C7A70">CO</text>
+    <text x="284" y="373.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">计算机组成原理</text>
+    <text x="284" y="397.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C">一门统考科目</text>
+    <rect x="284" y="412" width="196" height="3" fill="#111111" stroke="none" />
+    <text x="496" y="320.3" font-size="118" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#B07A16">OS</text>
+    <text x="496" y="373.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">操作系统</text>
+    <text x="496" y="397.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C">一门统考科目</text>
+    <rect x="496" y="412" width="196" height="3" fill="#111111" stroke="none" />
+    <text x="708" y="320.3" font-size="118" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#E23D2E">NET</text>
+    <text x="708" y="373.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">计算机网络</text>
+    <text x="708" y="397.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C">一门统考科目</text>
+    <rect x="708" y="412" width="196" height="3" fill="#111111" stroke="none" />
+  </g>
+  <g id="p02-links" data-pptx-bounds="71.25 433.25 1137.5 160.25">
+    <line x1="72" y1="434" x2="1208" y2="434" fill="none" stroke="#111111" stroke-width="1.5" stroke-opacity="1" />
+    <text x="72" y="453.05" font-size="13" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">跨科对</text>
+    <text x="216" y="453.05" font-size="13" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">知识牵连</text>
+    <text x="600" y="453.05" font-size="13" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">涉及科目</text>
+    <rect x="72" y="466" width="1136" height="16" fill="#F5F2EC" stroke="none" />
+    <circle cx="80" cy="499" r="7" fill="#1F3AF0" stroke="none" />
+    <text x="92" y="501.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">DS</text>
+    <text x="130" y="501.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C">×</text>
+    <circle cx="168" cy="499" r="7" fill="#0C7A70" stroke="none" />
+    <text x="180" y="501.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">CO</text>
+    <text x="216" y="503.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">存储结构 × 寻址方式</text>
+    <text x="600" y="501.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">数据结构 ↔ 计算机组成原理</text>
+    <line x1="72" y1="512" x2="1208" y2="512" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <circle cx="80" cy="526" r="7" fill="#0C7A70" stroke="none" />
+    <text x="92" y="528.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">CO</text>
+    <text x="130" y="528.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C">×</text>
+    <circle cx="168" cy="526" r="7" fill="#B07A16" stroke="none" />
+    <text x="180" y="528.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">OS</text>
+    <text x="216" y="530.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">Cache × 虚拟内存</text>
+    <text x="600" y="528.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">计算机组成原理 ↔ 操作系统</text>
+    <line x1="72" y1="539" x2="1208" y2="539" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <circle cx="80" cy="553" r="7" fill="#B07A16" stroke="none" />
+    <text x="92" y="555.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">OS</text>
+    <text x="130" y="555.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C">×</text>
+    <circle cx="168" cy="553" r="7" fill="#E23D2E" stroke="none" />
+    <text x="180" y="555.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">NET</text>
+    <text x="216" y="557.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">进程 × 协议栈</text>
+    <text x="600" y="555.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">操作系统 ↔ 计算机网络</text>
+    <line x1="72" y1="566" x2="1208" y2="566" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <circle cx="80" cy="580" r="7" fill="#1F3AF0" stroke="none" />
+    <text x="92" y="582.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">DS</text>
+    <text x="130" y="582.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C">×</text>
+    <circle cx="168" cy="580" r="7" fill="#B07A16" stroke="none" />
+    <text x="180" y="582.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">OS</text>
+    <text x="216" y="584.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">算法 × 调度</text>
+    <text x="600" y="582.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">数据结构 ↔ 操作系统</text>
+    <line x1="72" y1="593" x2="1208" y2="593" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p02-takeaway" data-pptx-bounds="72 616 1136 40">
+    <rect x="72" y="616" width="1136" height="40" fill="#111111" stroke="none" />
+    <text x="92" y="642.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="92" dy="0"><tspan fill="#EDEAE3">刷题能查漏；但「为什么错、牵连哪一科、下次怎么避开」—— </tspan><tspan fill="#FFFFFF" font-weight="bold">408-mentor 补的正是这三件事。</tspan></tspan></text>
+  </g>
+  <g id="p02-pageno" data-pptx-bounds="1065.21 684 52.79 14.4">
+    <text x="1118" y="694.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="bold" font-style="normal" fill="#6B655C">02 / 12</text>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="ending" font-family="Arial, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F5F2EC" />
+  <g id="p12-call" data-pptx-bounds="71.5 58 721 537.6">
+    <text x="72" y="69.9" font-size="14" text-anchor="start" letter-spacing="2.2" font-weight="bold" font-style="normal" fill="#1F3AF0">11 GET STARTED · 开始使用</text>
+    <text x="72" y="125.1" font-size="46" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">把这个链接<tspan x="72" dy="58.88" data-paragraph-soft-break="0" data-paragraph-line-break="1">丢给 Agent 就行</tspan></text>
+    <rect x="72" y="224" width="180" height="6" fill="#1F3AF0" stroke="none" />
+    <rect x="72" y="266" width="720" height="96" fill="#111111" stroke="none" />
+    <text x="96" y="297" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#D8D2C7">帮我安装这个 skill：</text>
+    <text x="96" y="333.25" font-size="25" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFFFFF">https://github.com/WeatherCore/408</text>
+    <rect x="72" y="408" width="44" height="44" fill="#111111" stroke="none" />
+    <use data-icon="simple-icons/github" x="81" y="417" size="26" fill="#FFFFFF" stroke-width="2" />
+    <text x="130" y="430.4" font-size="24" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">WeatherCore/408</text>
+    <text x="130" y="457.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">MIT License · 开源 · 可 Fork 与贡献易错档案</text>
+    <line x1="72" y1="500" x2="792" y2="500" fill="none" stroke="#B9B2A6" stroke-width="1" stroke-opacity="1" />
+    <use data-icon="tabler-outline/star" x="72" y="522" size="26" fill="#8A6A18" stroke-width="2" />
+    <text x="112" y="533.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">如果它帮到了你的 408 备考，点一颗 Star 让更多考研人看到。</text>
+    <text x="72" y="589.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">408-mentor —— 把 17 年真题装进教案的 AI 良师</text>
+  </g>
+  <g id="p12-mark" data-pptx-bounds="850 180 300 300">
+    <path fill="#111111" stroke="none" fill-opacity="1" d="M 1000 180 A 150 150 0 0 1 1000 480 A 150 150 0 0 1 1000 180 Z M 1000 206 A 124 124 0 0 0 1000 454 A 124 124 0 0 0 1000 206 Z" />
+    <path fill="#1F3AF0" stroke="none" fill-opacity="1" d="M 1010.46347106 180.36539246 A 150 150 0 0 1 1149.63460754 319.53652894 L 1123.69794223 321.35019726 A 124 124 0 0 0 1008.64980274 206.30205777 Z" />
+    <path fill="#0C7A70" stroke="none" fill-opacity="1" d="M 1149.63460754 340.46347106 A 150 150 0 0 1 1010.46347106 479.63460754 L 1008.64980274 453.69794223 A 124 124 0 0 0 1123.69794223 338.64980274 Z" />
+    <path fill="#B07A16" stroke="none" fill-opacity="1" d="M 989.53652894 479.63460754 A 150 150 0 0 1 850.36539246 340.46347106 L 876.30205777 338.64980274 A 124 124 0 0 0 991.35019726 453.69794223 Z" />
+    <path fill="#E23D2E" stroke="none" fill-opacity="1" d="M 850.36539246 319.53652894 A 150 150 0 0 1 989.53652894 180.36539246 L 991.35019726 206.30205777 A 124 124 0 0 0 876.30205777 321.35019726 Z" />
+    <text x="872.6409" y="393.7" font-size="130" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">408</text>
+  </g>
+  <g id="p12-marks" data-pptx-bounds="27.5 27.5 1225 665" fill="none" stroke="#B9B2A6" stroke-width="1" stroke-opacity="1">
+    <line x1="28" y1="36" x2="44" y2="36" />
+    <line x1="36" y1="28" x2="36" y2="44" />
+    <line x1="1236" y1="36" x2="1252" y2="36" />
+    <line x1="1244" y1="28" x2="1244" y2="44" />
+    <line x1="28" y1="684" x2="44" y2="684" />
+    <line x1="36" y1="676" x2="36" y2="692" />
+    <line x1="1236" y1="684" x2="1252" y2="684" />
+    <line x1="1244" y1="676" x2="1244" y2="692" />
+  </g>
+</svg>

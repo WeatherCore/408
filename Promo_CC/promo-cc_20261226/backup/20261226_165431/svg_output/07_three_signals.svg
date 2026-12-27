@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F5F2EC" />
+  <g id="p07-head" data-pptx-bounds="72 58 706.04 117.2" font-style="normal" text-anchor="start">
+    <text x="72" y="69.9" font-size="14" letter-spacing="2.2" font-weight="bold" fill="#1F3AF0">06 ADAPTIVE · 三信号分层</text>
+    <text x="72" y="125.1" font-size="46" font-family="Cambria, Microsoft YaHei" font-weight="bold" fill="#111111">三条信号，各管各的事</text>
+    <text x="72" y="167.85" font-size="21" font-weight="normal" fill="#4A4742">不是「错一题就重新定义你」—— 每条信号有明确的作用域和优先级。</text>
+  </g>
+  <g id="p07-table" data-pptx-bounds="71.25 199.25 1137.5 392.75">
+    <line x1="72" y1="200" x2="1208" y2="200" fill="none" stroke="#111111" stroke-width="1.5" stroke-opacity="1" />
+    <text x="72" y="218.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">信号</text>
+    <text x="160" y="218.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">名称</text>
+    <text x="372" y="218.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">作用域</text>
+    <text x="772" y="218.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">它写什么</text>
+    <rect x="72" y="240" width="10" height="104" fill="#1F3AF0" stroke="none" />
+    <text x="90" y="272.6" font-size="36" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">01</text>
+    <text x="160" y="259.55" font-size="23" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">用户自声明</text>
+    <rect x="160" y="278" width="190" height="26" fill="#1F3AF0" stroke="none" />
+    <text x="160" y="295.875" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">最高优先级</text>
+    <text x="160" y="327.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">写入 profile.json · level</text>
+    <text x="372" y="256.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">设定 / 覆盖水平标签</text>
+    <text x="372" y="288.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742" data-pptx-reflow-width="400">「第一次接触」→ 初学 「学过但忘了」→ 复习<tspan x="372" dy="25.5" data-paragraph-join-space="1">「考前冲刺」→ 冲刺</tspan></text>
+    <line x1="72" y1="356" x2="1208" y2="356" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <rect x="72" y="364" width="10" height="104" fill="#111111" stroke="none" />
+    <text x="90" y="396.6" font-size="36" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">02</text>
+    <text x="160" y="383.55" font-size="23" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">问题措辞推断</text>
+    <rect x="160" y="402" width="190" height="26" fill="#111111" stroke="none" />
+    <text x="160" y="419.875" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">中优先级</text>
+    <text x="160" y="451.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">写入 levelHistory 审计轨迹</text>
+    <text x="372" y="380.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">温和修正水平标签</text>
+    <text x="372" y="412.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742" data-pptx-reflow-width="400">自报初学但措辞专业 → 温和上调；反之亦然，<tspan x="372" dy="25.5" data-paragraph-join-space="0">不粗暴推翻自声明。</tspan></text>
+    <line x1="72" y1="480" x2="1208" y2="480" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <rect x="72" y="488" width="10" height="104" fill="#E23D2E" stroke="none" />
+    <text x="90" y="520.6" font-size="36" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#E23D2E">03</text>
+    <text x="160" y="507.55" font-size="23" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">做题表现</text>
+    <rect x="160" y="526" width="190" height="26" fill="#C4301F" stroke="none" />
+    <text x="160" y="543.875" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">局部 · 不改标签</text>
+    <text x="160" y="575.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">不写标签，只做局部调节</text>
+    <text x="372" y="504.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">当前知识点闭环内即时调节</text>
+    <text x="372" y="536.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742" data-pptx-reflow-width="400">连错同一知识点 2 题 → 换讲法、降深度、降<tspan x="372" dy="25.5" data-paragraph-join-space="0">题难度。</tspan></text>
+  </g>
+  <g id="p07-takeaway" data-pptx-bounds="72 640 1136 40">
+    <rect x="72" y="640" width="1136" height="40" fill="#111111" stroke="none" />
+    <text x="90" y="666.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="90" dy="0"><tspan fill="#EDEAE3">真实老师：不会因一道题重新定义学生，</tspan><tspan fill="#FFFFFF" font-weight="bold">但会因一道错题换一种讲法。</tspan></tspan></text>
+  </g>
+  <g id="p07-pageno" data-pptx-bounds="1065.21 684 52.79 14.4">
+    <text x="1118" y="694.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="bold" font-style="normal" fill="#6B655C">07 / 12</text>
+  </g>
+</svg>

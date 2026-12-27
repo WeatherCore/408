@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F5F2EC" />
+  <g id="p11-head" data-pptx-bounds="72 58 868.56 117.2" font-style="normal" text-anchor="start">
+    <text x="72" y="69.9" font-size="14" letter-spacing="2.2" font-weight="bold" fill="#1F3AF0">10 ENGINEERING · 可验证的工程</text>
+    <text x="72" y="125.1" font-size="46" font-family="Cambria, Microsoft YaHei" font-weight="bold" fill="#111111">它不是提示词包，每个数字都能跑出来</text>
+    <text x="72" y="167.85" font-size="21" font-weight="normal" fill="#4A4742">索引、答案、画像全部是结构化数据 —— 运行仓库里的命令就能复现页面上的每一项。</text>
+  </g>
+  <g id="p11-stats" data-pptx-bounds="71.25 199.25 1137.5 179.15">
+    <line x1="72" y1="200" x2="1208" y2="200" fill="none" stroke="#111111" stroke-width="1.5" stroke-opacity="1" />
+    <text x="72" y="272.6" font-size="76" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">799</text>
+    <text x="76" y="317" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">道真题</text>
+    <text x="76" y="346.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">17 年 · 每年 47 题</text>
+    <text x="76" y="372.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">680 选择 + 119 综合</text>
+    <line x1="342" y1="214" x2="342" y2="370" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="356" y="272.6" font-size="76" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">1947</text>
+    <text x="360" y="317" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">个倒排词条</text>
+    <text x="360" y="346.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">知识点 → 年份 · 题号</text>
+    <text x="360" y="372.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">支持 --syn 同义扩展</text>
+    <line x1="626" y1="214" x2="626" y2="370" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="640" y="272.6" font-size="76" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">680</text>
+    <text x="644" y="317" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">个官方答案</text>
+    <text x="644" y="346.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">17 年 × 40 题</text>
+    <text x="644" y="372.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">答案页逐题视觉核验</text>
+    <line x1="910" y1="214" x2="910" y2="370" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="924" y="272.6" font-size="76" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">5</text>
+    <text x="928" y="317" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">个工作脚本</text>
+    <text x="928" y="346.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">Node + Python</text>
+    <text x="928" y="372.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">含冒烟测试 · 部署同步</text>
+  </g>
+  <g id="p11-cmds" data-pptx-bounds="72 408 790 200">
+    <rect x="72" y="408" width="790" height="200" fill="#111111" stroke="none" />
+    <rect x="72" y="408" width="790" height="32" fill="#242220" stroke="none" />
+    <text x="86" y="428.875" font-size="13" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#B9B4AA">408-mentor / scripts</text>
+    <text x="90" y="464.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#7ED7A5">$</text>
+    <text x="110" y="463.6" font-size="16" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF">exam-pdf-loader.js stats</text>
+    <text x="558" y="463.6" font-size="16" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#B5B0A7">799 题 · 47 题/年 · 四科分布</text>
+    <text x="90" y="502.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#7ED7A5">$</text>
+    <text x="110" y="501.6" font-size="16" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF">exam-pdf-loader.js search --syn 快排</text>
+    <text x="558" y="501.6" font-size="16" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#B5B0A7">命中 2012 年第 10 题</text>
+    <text x="90" y="540.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#7ED7A5">$</text>
+    <text x="110" y="539.6" font-size="16" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF">profile-manager.js read</text>
+    <text x="558" y="539.6" font-size="16" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#B5B0A7">当前目录的学习画像 JSON</text>
+    <text x="90" y="578.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#7ED7A5">$</text>
+    <text x="110" y="577.6" font-size="16" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF">question_clip.py shot 2012 10</text>
+    <text x="558" y="577.6" font-size="16" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#B5B0A7">单题裁剪 PNG，不泄露邻题</text>
+  </g>
+  <g id="p11-gates" data-pptx-bounds="885.5 408 323 202.5">
+    <text x="886" y="418.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">质量闸门</text>
+    <use data-icon="tabler-outline/circle-check" x="886" y="442" size="18" fill="#E23D2E" stroke-width="2" />
+    <text x="912" y="451.6" font-size="16" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">冒烟测试</text>
+    <text x="912" y="470.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">5 路并发写入</text>
+    <line x1="886" y1="478" x2="1208" y2="478" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <use data-icon="tabler-outline/shield-check" x="886" y="486" size="18" fill="#E23D2E" stroke-width="2" />
+    <text x="912" y="495.6" font-size="16" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">防污染</text>
+    <text x="912" y="514.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">--correct 严格校验</text>
+    <line x1="886" y1="522" x2="1208" y2="522" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <use data-icon="tabler-outline/list-check" x="886" y="530" size="18" fill="#E23D2E" stroke-width="2" />
+    <text x="912" y="539.6" font-size="16" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">裁剪嵌套</text>
+    <text x="912" y="558.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">裁剪框覆盖 ≥ 99%</text>
+    <line x1="886" y1="566" x2="1208" y2="566" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <use data-icon="tabler-outline/certificate" x="886" y="574" size="18" fill="#E23D2E" stroke-width="2" />
+    <text x="912" y="583.6" font-size="16" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">答案核验</text>
+    <text x="912" y="602.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">17 年官方答案逐题读图</text>
+    <line x1="886" y1="610" x2="1208" y2="610" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p11-footer" data-pptx-bounds="71.5 661.5 1137 1">
+    <line x1="72" y1="662" x2="1208" y2="662" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p11-footnote" data-pptx-bounds="72 672 524.81 18">
+    <text x="72" y="684.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C">本页所有数字均可在仓库中复现；裁剪框覆盖率与核验口径见 README。</text>
+  </g>
+  <g id="p11-pageno" data-pptx-bounds="1065.21 684 52.79 14.4">
+    <text x="1118" y="694.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="bold" font-style="normal" fill="#6B655C">11 / 12</text>
+  </g>
+</svg>

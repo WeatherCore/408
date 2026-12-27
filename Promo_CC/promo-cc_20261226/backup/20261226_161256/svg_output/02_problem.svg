@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#FAF7F2" />
+  <g id="p02-head" data-pptx-bounds="72 62 886.43 114.4" font-style="normal" text-anchor="start">
+    <text x="72" y="73.9" font-size="14" letter-spacing="1.6" font-weight="bold" fill="#6B4FD8">THE PROBLEM</text>
+    <text x="72" y="127.7" font-size="42" font-family="Cambria, Microsoft YaHei" font-weight="bold" fill="#1A1714">四本砖头，还互相勾连</text>
+    <text x="72" y="168.7" font-size="22" font-weight="normal" fill="#4A4540">408 考的不是四门孤立科目 —— 一个知识点横跨两三科，单科讲不透，跨科靠自学。</text>
+  </g>
+  <g id="p02-bricks" data-pptx-bounds="71.5 235.5 1177 251">
+    <rect x="72" y="236" width="270" height="250" fill="#F4F0E8" stroke="#E4DDD1" stroke-width="1" />
+    <rect x="72" y="236" width="270" height="46" fill="#6B4FD8" stroke="none" />
+    <text x="92" y="263" font-size="20" text-anchor="start" letter-spacing="1.4" font-weight="bold" font-style="normal" fill="#FFFFFF">DS</text>
+    <text x="92" y="332.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">数据结构</text>
+    <text x="92" y="375.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">一门统考科目</text>
+    <line x1="92" y1="460" x2="92" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="130" y1="460" x2="130" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="168" y1="460" x2="168" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="206" y1="460" x2="206" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="244" y1="460" x2="244" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="282" y1="460" x2="282" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="320" y1="460" x2="320" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <rect x="374" y="236" width="270" height="250" fill="#F4F0E8" stroke="#E4DDD1" stroke-width="1" />
+    <rect x="374" y="236" width="270" height="46" fill="#0B756C" stroke="none" />
+    <text x="394" y="263" font-size="20" text-anchor="start" letter-spacing="1.4" font-weight="bold" font-style="normal" fill="#FFFFFF">CO</text>
+    <text x="394" y="332.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">计算机组成原理</text>
+    <text x="394" y="375.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">一门统考科目</text>
+    <line x1="394" y1="460" x2="394" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="432" y1="460" x2="432" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="470" y1="460" x2="470" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="508" y1="460" x2="508" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="546" y1="460" x2="546" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="584" y1="460" x2="584" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="622" y1="460" x2="622" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <rect x="676" y="236" width="270" height="250" fill="#F4F0E8" stroke="#E4DDD1" stroke-width="1" />
+    <rect x="676" y="236" width="270" height="46" fill="#9B661A" stroke="none" />
+    <text x="696" y="263" font-size="20" text-anchor="start" letter-spacing="1.4" font-weight="bold" font-style="normal" fill="#FFFFFF">OS</text>
+    <text x="696" y="332.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">操作系统</text>
+    <text x="696" y="375.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">一门统考科目</text>
+    <line x1="696" y1="460" x2="696" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="734" y1="460" x2="734" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="772" y1="460" x2="772" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="810" y1="460" x2="810" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="848" y1="460" x2="848" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="886" y1="460" x2="886" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="924" y1="460" x2="924" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <rect x="978" y="236" width="270" height="250" fill="#F4F0E8" stroke="#E4DDD1" stroke-width="1" />
+    <rect x="978" y="236" width="270" height="46" fill="#3D7BC9" stroke="none" />
+    <text x="998" y="263" font-size="20" text-anchor="start" letter-spacing="1.4" font-weight="bold" font-style="normal" fill="#FFFFFF">NET</text>
+    <text x="998" y="332.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">计算机网络</text>
+    <text x="998" y="375.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">一门统考科目</text>
+    <line x1="998" y1="460" x2="998" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="1036" y1="460" x2="1036" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="1074" y1="460" x2="1074" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="1112" y1="460" x2="1112" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="1150" y1="460" x2="1150" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="1188" y1="460" x2="1188" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+    <line x1="1226" y1="460" x2="1226" y2="472" fill="none" stroke="#CFC5B5" stroke-width="2" stroke-opacity="1" />
+  </g>
+  <g id="p02-links" data-pptx-bounds="184.57 239 889.18 379.75">
+    <line x1="358" y1="244" x2="358" y2="478" fill="none" stroke="#1A1714" stroke-width="2" stroke-dasharray="6 4" stroke-opacity="1" />
+    <circle cx="358" cy="244" r="5" fill="#6B4FD8" stroke="none" />
+    <circle cx="358" cy="478" r="5" fill="#0B756C" stroke="none" />
+    <line x1="660" y1="244" x2="660" y2="478" fill="none" stroke="#1A1714" stroke-width="2" stroke-dasharray="6 4" stroke-opacity="1" />
+    <circle cx="660" cy="244" r="5" fill="#0B756C" stroke="none" />
+    <circle cx="660" cy="478" r="5" fill="#9B661A" stroke="none" />
+    <line x1="962" y1="244" x2="962" y2="478" fill="none" stroke="#1A1714" stroke-width="2" stroke-dasharray="6 4" stroke-opacity="1" />
+    <circle cx="962" cy="244" r="5" fill="#9B661A" stroke="none" />
+    <circle cx="962" cy="478" r="5" fill="#3D7BC9" stroke="none" />
+    <line x1="358" y1="508" x2="358" y2="534" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1" />
+    <text x="248" y="552.75" font-size="15" text-anchor="middle" letter-spacing="1" font-weight="bold" font-style="normal" fill="#1A1714">DS × CO</text>
+    <text x="248" y="575.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#4A4540">存储结构 × 寻址</text>
+    <line x1="660" y1="508" x2="660" y2="534" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1" />
+    <text x="550" y="552.75" font-size="15" text-anchor="middle" letter-spacing="1" font-weight="bold" font-style="normal" fill="#1A1714">CO × OS</text>
+    <text x="550" y="575.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#4A4540">缓存 × 虚拟内存</text>
+    <line x1="962" y1="508" x2="962" y2="534" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1" />
+    <text x="852" y="552.75" font-size="15" text-anchor="middle" letter-spacing="1" font-weight="bold" font-style="normal" fill="#1A1714">OS × NET</text>
+    <text x="852" y="575.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#4A4540">进程 × 协议栈</text>
+    <path fill="none" stroke="#0B756C" stroke-width="1.5" d="M 207 618 L 207 588 L 1073 588 L 1073 618" />
+    <text x="480" y="611.6" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0B756C">DS × NET 算法 × 拥塞控制</text>
+  </g>
+  <g id="p02-takeaway" data-pptx-bounds="71.5 649.5 1137 33.1">
+    <line x1="72" y1="650" x2="1208" y2="650" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1" />
+    <text x="72" y="676.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">刷题能查漏；但「为什么错、牵连哪一科、下次怎么避开」—— 408-mentor 补的正是这三件事。</text>
+  </g>
+  <g id="p02-pageno" data-pptx-bounds="1045.28 684 42.72 14.4">
+    <text x="1088" y="694.2" font-size="12" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#6E665C">02 / 12</text>
+  </g>
+</svg>

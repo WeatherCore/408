@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F5F2EC" />
+  <g id="p06-head" data-pptx-bounds="72 58 750.7 117.2" font-style="normal" text-anchor="start">
+    <text x="72" y="69.9" font-size="14" letter-spacing="2.2" font-weight="bold" fill="#1F3AF0">05 TEACHING · 回答结构</text>
+    <text x="72" y="125.1" font-size="46" font-family="Cambria, Microsoft YaHei" font-weight="bold" fill="#111111">一次不灌完，分层给</text>
+    <text x="72" y="167.85" font-size="21" font-weight="normal" fill="#4A4742">每一轮回答都是「必出五层」加「追问才出三层」—— 尊重你的认知节奏。</text>
+  </g>
+  <g id="p06-always" data-pptx-bounds="71.25 206 629.5 396">
+    <text x="72" y="217.05" font-size="13" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">必出 · 每轮都在</text>
+    <line x1="72" y1="230" x2="700" y2="230" fill="none" stroke="#111111" stroke-width="1.5" stroke-opacity="1" />
+    <text x="72" y="264.7" font-size="22" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">01</text>
+    <use data-icon="tabler-outline/target" x="116" y="254" size="28" fill="#111111" stroke-width="1.8" />
+    <text x="158" y="266.7" font-size="22" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">一句话直觉</text>
+    <text x="372" y="265.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">生活类比，一句话抓住本质</text>
+    <line x1="72" y1="312" x2="700" y2="312" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="72" y="344.7" font-size="22" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">02</text>
+    <use data-icon="tabler-outline/book" x="116" y="334" size="28" fill="#111111" stroke-width="1.8" />
+    <text x="158" y="346.7" font-size="22" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">原理深讲</text>
+    <text x="372" y="345.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">核心概念与机制，按水平调深度</text>
+    <line x1="72" y1="392" x2="700" y2="392" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="72" y="424.7" font-size="22" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">03</text>
+    <use data-icon="tabler-outline/alert-triangle" x="116" y="414" size="28" fill="#111111" stroke-width="1.8" />
+    <text x="158" y="426.7" font-size="22" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">易错辨析</text>
+    <text x="372" y="425.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">考试里学生最常踩的坑</text>
+    <line x1="72" y1="472" x2="700" y2="472" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="72" y="504.7" font-size="22" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">04</text>
+    <use data-icon="tabler-outline/list-check" x="116" y="494" size="28" fill="#111111" stroke-width="1.8" />
+    <text x="158" y="506.7" font-size="22" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">考点定位</text>
+    <text x="372" y="505.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">考纲位置 · 考查频率 · 命题角度</text>
+    <line x1="72" y1="552" x2="700" y2="552" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="72" y="584.7" font-size="22" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">05</text>
+    <use data-icon="tabler-outline/pencil" x="116" y="574" size="28" fill="#111111" stroke-width="1.8" />
+    <text x="158" y="586.7" font-size="22" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">来道题试试</text>
+    <text x="372" y="585.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">真题优先，四选项逐一解析</text>
+  </g>
+  <g id="p06-demand" data-pptx-bounds="739.5 206 469 331.2">
+    <text x="740" y="217.05" font-size="13" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#4A4742">追问才出 · 不抢戏</text>
+    <rect x="740" y="250" width="468" height="100" fill="#F5F2EC" stroke="#B9B2A6" stroke-width="1" stroke-dasharray="7 5" />
+    <use data-icon="tabler-outline/microscope" x="758" y="264" size="26" fill="#4A4742" stroke-width="1.8" />
+    <text x="794" y="279" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">细节展开</text>
+    <text x="758" y="318.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">底层 / 源码级 / 硬件级</text>
+    <rect x="740" y="376" width="468" height="100" fill="#F5F2EC" stroke="#B9B2A6" stroke-width="1" stroke-dasharray="7 5" />
+    <use data-icon="tabler-outline/code" x="758" y="390" size="26" fill="#4A4742" stroke-width="1.8" />
+    <text x="794" y="405" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">代码 · 图示</text>
+    <text x="758" y="444.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">DS 出 C 代码，CO 出 ASCII 图</text>
+    <text x="740" y="531.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">模板是骨架不是枷锁 —— 形式服务于教学效果。</text>
+  </g>
+  <g id="p06-skeleton" data-pptx-bounds="72 621.5 1077.29 41">
+    <text x="72" y="647.25" font-size="14" text-anchor="start" letter-spacing="1" font-weight="bold" font-style="normal" fill="#111111">实际回答顺序</text>
+    <rect x="240" y="622" width="118" height="40" fill="#1F3AF0" stroke="#1F3AF0" stroke-width="1" />
+    <text x="240" y="655.7" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">直觉</text>
+    <use data-icon="tabler-outline/arrow-right" x="359" y="628" size="14" fill="#6B655C" stroke-width="2" />
+    <rect x="372" y="622" width="118" height="40" fill="#F5F2EC" stroke="#B9B2A6" stroke-width="1" />
+    <text x="372" y="655.7" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">原理</text>
+    <use data-icon="tabler-outline/arrow-right" x="491" y="628" size="14" fill="#6B655C" stroke-width="2" />
+    <rect x="504" y="622" width="118" height="40" fill="#F5F2EC" stroke="#B9B2A6" stroke-width="1" />
+    <text x="504" y="655.7" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">易错</text>
+    <use data-icon="tabler-outline/arrow-right" x="623" y="628" size="14" fill="#6B655C" stroke-width="2" />
+    <rect x="636" y="622" width="118" height="40" fill="#F5F2EC" stroke="#B9B2A6" stroke-width="1" />
+    <text x="636" y="655.7" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">考点</text>
+    <use data-icon="tabler-outline/arrow-right" x="755" y="628" size="14" fill="#6B655C" stroke-width="2" />
+    <rect x="768" y="622" width="118" height="40" fill="#1F3AF0" stroke="#1F3AF0" stroke-width="1" />
+    <text x="768" y="655.7" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">出题</text>
+    <text x="916" y="648.375" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">骨架固定 → 细节按追问展开</text>
+  </g>
+  <g id="p06-pageno" data-pptx-bounds="1065.21 684 52.79 14.4">
+    <text x="1118" y="694.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="bold" font-style="normal" fill="#6B655C">06 / 12</text>
+  </g>
+</svg>

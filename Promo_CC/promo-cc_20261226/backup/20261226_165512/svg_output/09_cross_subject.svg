@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F5F2EC" />
+  <g id="p09-head" data-pptx-bounds="72 58 804.79 117.2" font-style="normal" text-anchor="start">
+    <text x="72" y="69.9" font-size="14" letter-spacing="2.2" font-weight="bold" fill="#1F3AF0">08 CONNECTION · 跨科图谱</text>
+    <text x="72" y="125.1" font-size="46" font-family="Cambria, Microsoft YaHei" font-weight="bold" fill="#111111">讲一科时，顺手把另一科牵出来</text>
+    <text x="72" y="167.85" font-size="21" font-weight="normal" fill="#4A4742">25+ 个跨科联结点写进图谱 —— 冲刺模式还会主动出「七大联结点」综合大题。</text>
+  </g>
+  <g id="p09-matrix" data-pptx-bounds="71.25 199.25 713.5 389.25">
+    <line x1="72" y1="200" x2="784" y2="200" fill="none" stroke="#111111" stroke-width="1.5" stroke-opacity="1" />
+    <text x="72" y="218.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">跨度</text>
+    <text x="242" y="218.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">联结点</text>
+    <text x="542" y="218.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">为什么连在一起</text>
+    <circle cx="82" cy="262" r="9" fill="#1F3AF0" stroke="none" />
+    <line x1="92" y1="262" x2="134" y2="262" fill="none" stroke="#111111" stroke-width="1.4" stroke-opacity="1" />
+    <circle cx="144" cy="262" r="9" fill="#0C7A70" stroke="none" />
+    <text x="162" y="266.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">DS × CO</text>
+    <text x="242" y="266.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">存储结构 ↔ 寻址方式</text>
+    <text x="542" y="265.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742" data-pptx-reflow-width="240">链表 / 数组 的内存布局决定寻<tspan x="542" dy="22.4" data-paragraph-join-space="0">址计算</tspan></text>
+    <line x1="72" y1="300" x2="784" y2="300" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <circle cx="82" cy="334" r="9" fill="#0C7A70" stroke="none" />
+    <line x1="92" y1="334" x2="134" y2="334" fill="none" stroke="#111111" stroke-width="1.4" stroke-opacity="1" />
+    <circle cx="144" cy="334" r="9" fill="#B07A16" stroke="none" />
+    <text x="162" y="338.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">CO × OS</text>
+    <text x="242" y="338.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">Cache · TLB · 虚拟内存</text>
+    <text x="542" y="337.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742" data-pptx-reflow-width="240">硬件翻译 + 软件页表，<tspan x="542" dy="22.4" data-paragraph-join-space="0">同一套机制</tspan></text>
+    <line x1="72" y1="372" x2="784" y2="372" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <circle cx="82" cy="406" r="9" fill="#B07A16" stroke="none" />
+    <line x1="92" y1="406" x2="134" y2="406" fill="none" stroke="#111111" stroke-width="1.4" stroke-opacity="1" />
+    <circle cx="144" cy="406" r="9" fill="#E23D2E" stroke="none" />
+    <text x="162" y="410.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">OS × NET</text>
+    <text x="242" y="410.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">进程调度 ↔ 协议栈</text>
+    <text x="542" y="409.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742" data-pptx-reflow-width="240">阻塞 / 就绪 ↔ 发送 / 接<tspan x="542" dy="22.4" data-paragraph-join-space="0">收缓冲</tspan></text>
+    <line x1="72" y1="444" x2="784" y2="444" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <circle cx="82" cy="478" r="9" fill="#1F3AF0" stroke="none" />
+    <line x1="92" y1="478" x2="134" y2="478" fill="none" stroke="#111111" stroke-width="1.4" stroke-opacity="1" />
+    <circle cx="144" cy="478" r="9" fill="#B07A16" stroke="none" />
+    <text x="162" y="482.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">DS × OS</text>
+    <text x="242" y="482.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">算法 ↔ 调度</text>
+    <text x="542" y="481.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">优先级队列就是堆</text>
+    <line x1="72" y1="516" x2="784" y2="516" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <circle cx="82" cy="550" r="9" fill="#0C7A70" stroke="none" />
+    <line x1="92" y1="550" x2="134" y2="550" fill="none" stroke="#111111" stroke-width="1.4" stroke-opacity="1" />
+    <circle cx="144" cy="550" r="9" fill="#E23D2E" stroke="none" />
+    <text x="162" y="554.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">CO × NET</text>
+    <text x="242" y="554.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">二进制 ↔ 子网划分</text>
+    <text x="542" y="553.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">掩码计算本质是按位运算</text>
+    <line x1="72" y1="588" x2="784" y2="588" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p09-link" data-pptx-bounds="811.5 200 397 405.5">
+    <text x="812" y="210.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">回答末尾的「拓展链接」</text>
+    <rect x="812" y="224" width="396" height="150" fill="#FFFFFF" stroke="#B9B2A6" stroke-width="1" />
+    <rect x="812" y="232" width="4" height="150" fill="#E23D2E" stroke="none" />
+    <use data-icon="tabler-outline/link" x="832" y="248" size="22" fill="#E23D2E" stroke-width="2" />
+    <text x="862" y="259.6" font-size="16" text-anchor="start" font-weight="bold" font-style="normal" fill="#C4301F">这也涉及 计算机组成原理</text>
+    <text x="832" y="301.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">存储系统 · TLB 快表</text>
+    <text x="832" y="332.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">想了解 TLB 在硬件层面如何加速？</text>
+    <text x="832" y="356.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">可以追问！</text>
+    <text x="812" y="414.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">冲刺模式 · 七大联结点</text>
+    <text x="812" y="441.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B655C">1</text>
+    <text x="834" y="442.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">虚拟内存 × Cache × TLB</text>
+    <line x1="812" y1="449" x2="1208" y2="449" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="812" y="467.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B655C">2</text>
+    <text x="834" y="468.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">页面置换 × 地址翻译</text>
+    <line x1="812" y1="475" x2="1208" y2="475" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="812" y="493.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B655C">3</text>
+    <text x="834" y="494.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">进程同步 × I/O 中断</text>
+    <line x1="812" y1="501" x2="1208" y2="501" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="812" y="519.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B655C">4</text>
+    <text x="834" y="520.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">流水线 × 指令周期</text>
+    <line x1="812" y1="527" x2="1208" y2="527" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="812" y="545.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B655C">5</text>
+    <text x="834" y="546.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">TCP 拥塞 × 滑动窗口</text>
+    <line x1="812" y1="553" x2="1208" y2="553" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="812" y="571.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B655C">6</text>
+    <text x="834" y="572.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">磁盘调度 × 文件系统</text>
+    <line x1="812" y1="579" x2="1208" y2="579" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+    <text x="812" y="597.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B655C">7</text>
+    <text x="834" y="598.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">内存管理 × 分段分页</text>
+    <line x1="812" y1="605" x2="1208" y2="605" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p09-footer" data-pptx-bounds="71.5 661.5 1137 1">
+    <line x1="72" y1="662" x2="1208" y2="662" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p09-footnote" data-pptx-bounds="72 672 528.3 18">
+    <text x="72" y="684.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C">策略：主科详讲 + 关联科拓展链接 —— 不灌水，也不放过那道跨科大题。</text>
+  </g>
+  <g id="p09-pageno" data-pptx-bounds="1065.21 684 52.79 14.4">
+    <text x="1118" y="694.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="bold" font-style="normal" fill="#6B655C">09 / 12</text>
+  </g>
+</svg>

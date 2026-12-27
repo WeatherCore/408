@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F5F2EC" />
+  <g id="p03-head" data-pptx-bounds="72 58 536.36 147.65" font-style="normal" text-anchor="start">
+    <text x="72" y="69.9" font-size="14" letter-spacing="2.2" font-weight="bold" fill="#1F3AF0">02 POSITIONING · 定位</text>
+    <text x="72" y="125.1" font-size="46" font-family="Cambria, Microsoft YaHei" font-weight="bold" fill="#111111">它是良师，不是搜索引擎</text>
+    <text x="72" y="167.85" font-size="21" font-weight="normal" fill="#4A4742">良师与搜索引擎的差别只有三件事<tspan x="72" dy="30.45" data-paragraph-soft-break="0" data-paragraph-line-break="1">—— 三个支柱，各自落到具体文件与脚本。</tspan></text>
+  </g>
+  <g id="p03-quote" data-pptx-bounds="806 196 399.86 368">
+    <text x="806" y="241.9" font-size="54" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#E23D2E">“</text>
+    <text x="806" y="331.5" font-size="30" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111"><tspan x="806" dy="0"><tspan>它讲的是</tspan><tspan fill="#1F3AF0">为什么这样</tspan><tspan>、</tspan></tspan><tspan x="806" dy="39.6" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan>怎么考、</tspan></tspan><tspan x="806" dy="39.6" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan fill="#E23D2E">坑在哪</tspan><tspan>，</tspan></tspan><tspan x="806" dy="39.6" data-paragraph-soft-break="0" data-paragraph-line-break="1"><tspan>而不是选 C 因为 ABCD。</tspan></tspan></text>
+    <text x="806" y="537.6" font-size="16" text-anchor="start" font-weight="bold" font-style="normal" fill="#4A4742">—— 设计哲学 · README</text>
+    <rect x="806" y="560" width="60" height="4" fill="#111111" stroke="none" />
+  </g>
+  <g id="p03-cols" data-pptx-bounds="71.25 206 689.5 24.75">
+    <text x="252" y="216.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#6B655C">搜索引擎</text>
+    <text x="544" y="216.2" font-size="12" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="bold" font-style="normal" fill="#1F3AF0">408-mentor</text>
+    <line x1="72" y1="230" x2="760" y2="230" fill="none" stroke="#111111" stroke-width="1.5" stroke-opacity="1" />
+  </g>
+  <g id="p03-row1" data-pptx-bounds="71.5 246 689 132.5">
+    <text x="72" y="269.8" font-size="28" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">01</text>
+    <use data-icon="tabler-outline/users" x="74" y="294" size="26" fill="#111111" stroke-width="1.8" />
+    <text x="112" y="286.625" font-size="23" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">记得住你</text>
+    <text x="252" y="272.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C" data-pptx-reflow-width="280">每次对话从零开始，上一次答错的<tspan x="252" dy="24.65" data-paragraph-join-space="0">题不再提起</tspan></text>
+    <text x="544" y="264.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111" data-pptx-reflow-width="200">跨会话学习画像：水平标<tspan x="544" dy="24.65" data-paragraph-join-space="0">签与做题记录写入本地</tspan><tspan x="544" dy="24.65" data-paragraph-join-space="1">profile.json</tspan></text>
+    <rect x="530" y="250" width="3" height="42" fill="#1F3AF0" stroke="none" />
+    <line x1="72" y1="378" x2="760" y2="378" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p03-row2" data-pptx-bounds="71.5 388 689 132.5">
+    <text x="72" y="411.8" font-size="28" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B655C">02</text>
+    <use data-icon="tabler-outline/adjustments" x="74" y="436" size="26" fill="#111111" stroke-width="1.8" />
+    <text x="112" y="428.625" font-size="23" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">调得动教法</text>
+    <text x="252" y="414.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C">千人一面，同一套解释丢给所有人</text>
+    <text x="544" y="406.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111" data-pptx-reflow-width="200">三信号分层：自声明定标<tspan x="544" dy="24.65" data-paragraph-join-space="0">签，措辞温和修正，</tspan><tspan x="544" dy="24.65" data-paragraph-join-space="0">做题表现即时调节</tspan></text>
+    <rect x="530" y="392" width="3" height="42" fill="#1F3AF0" stroke="none" />
+    <line x1="72" y1="520" x2="760" y2="520" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p03-row3" data-pptx-bounds="71.5 530 689 132.5">
+    <text x="72" y="553.8" font-size="28" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B655C">03</text>
+    <use data-icon="tabler-outline/hierarchy-2" x="74" y="578" size="26" fill="#111111" stroke-width="1.8" />
+    <text x="112" y="570.625" font-size="23" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">看得见全局</text>
+    <text x="252" y="556.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C" data-pptx-reflow-width="280">只回答你问的那一个点，关联知识<tspan x="252" dy="24.65" data-paragraph-join-space="0">靠你自己想起来</tspan></text>
+    <text x="544" y="548.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111" data-pptx-reflow-width="200">跨科图谱：讲 OS 虚拟<tspan x="544" dy="24.65" data-paragraph-join-space="0">内存时，主动提示它牵连</tspan><tspan x="544" dy="24.65" data-paragraph-join-space="0">计组的 TLB</tspan></text>
+    <rect x="530" y="534" width="3" height="42" fill="#1F3AF0" stroke="none" />
+    <line x1="72" y1="662" x2="760" y2="662" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p03-footer" data-pptx-bounds="71.5 661.5 1137 1">
+    <line x1="72" y1="662" x2="1208" y2="662" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p03-footnote" data-pptx-bounds="72 672 630.97 18">
+    <text x="72" y="684.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C">数据来源：README「三大支柱」与「设计哲学」；每一根支柱都落到具体文件与脚本。</text>
+  </g>
+  <g id="p03-pageno" data-pptx-bounds="1065.21 684 52.79 14.4">
+    <text x="1118" y="694.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="bold" font-style="normal" fill="#6B655C">03 / 12</text>
+  </g>
+</svg>

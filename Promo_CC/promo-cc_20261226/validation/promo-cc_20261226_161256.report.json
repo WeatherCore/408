@@ -1,0 +1,275 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed-with-warnings",
+  "output": {
+    "path": "D:\\1\\Promo_CC\\promo-cc_20261226\\exports\\promo-cc_20261226_161256.pptx",
+    "bytes": 106153
+  },
+  "source": {
+    "svg_slide_count": 12,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "35f3aba1a5c16bdb0f8b97677bf9e9b73fd310f58e554c6bfba226a547839472",
+      "file_count": 12,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "abf7f811b26492e4ecadfb2049c613236aad7314d0f737dbecf3c323162f28af"
+        },
+        {
+          "file": "02_problem.svg",
+          "sha256": "6976a65782a2f9e21bb0f9859aad0bdd0e0ac8303dd1b7cffb8d824ec2c458a3"
+        },
+        {
+          "file": "03_positioning.svg",
+          "sha256": "989dd9be3168ee10657d94ccad9c32822180c4bed83a9b903b58057e72c609e1"
+        },
+        {
+          "file": "04_exam_index.svg",
+          "sha256": "423af6ba882907f7dab5ed6ec9ee4b129cd3126347b17a0dafc5ebca04645965"
+        },
+        {
+          "file": "05_question_loop.svg",
+          "sha256": "d03df07aede38b9d1dd9dfb849da93c613ac7c98b83f6231b9362d46b8d02531"
+        },
+        {
+          "file": "06_answer_structure.svg",
+          "sha256": "7d9da21ebdbe098610efe8bd259a76a39affd73bbce514fc1c107b90c81effa8"
+        },
+        {
+          "file": "07_three_signals.svg",
+          "sha256": "8556aa265645e3577ddb4a7762cfc26d4c5ec4a468bd4fac3f04eaef2af45b8e"
+        },
+        {
+          "file": "08_profile.svg",
+          "sha256": "ee706367471f88d2a651128009246d1dbd7b3ccb274fadde68483b36e82da5b1"
+        },
+        {
+          "file": "09_cross_subject.svg",
+          "sha256": "ada0af35cbfe55ae5834d7e3e54866b70e33a39567f8b12db5f37c27ee559e32"
+        },
+        {
+          "file": "10_usage.svg",
+          "sha256": "f76a894153d2a1103f38fe71ca1cdc71bc6e2bbb5f07f86e8a94a9a9b264bfac"
+        },
+        {
+          "file": "11_engineering.svg",
+          "sha256": "a2779c1c106fd732d75269d2e4695fa498675108d035e593b0fcd16c0c3be360"
+        },
+        {
+          "file": "12_closing.svg",
+          "sha256": "f959f3f57be17f8797169bb82946ebf40330cbd85ee147922b9c30281e060979"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 12,
+    "notes": 12,
+    "masters": 1,
+    "layouts": 1,
+    "charts": 0,
+    "tables": 0,
+    "workbooks": 0
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "passed",
+    "quality_warnings": "warning",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "D:\\1\\Promo_CC\\promo-cc_20261226\\validation\\svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "canonical_authoring": true,
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "35f3aba1a5c16bdb0f8b97677bf9e9b73fd310f58e554c6bfba226a547839472",
+      "file_count": 12,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "abf7f811b26492e4ecadfb2049c613236aad7314d0f737dbecf3c323162f28af"
+        },
+        {
+          "file": "02_problem.svg",
+          "sha256": "6976a65782a2f9e21bb0f9859aad0bdd0e0ac8303dd1b7cffb8d824ec2c458a3"
+        },
+        {
+          "file": "03_positioning.svg",
+          "sha256": "989dd9be3168ee10657d94ccad9c32822180c4bed83a9b903b58057e72c609e1"
+        },
+        {
+          "file": "04_exam_index.svg",
+          "sha256": "423af6ba882907f7dab5ed6ec9ee4b129cd3126347b17a0dafc5ebca04645965"
+        },
+        {
+          "file": "05_question_loop.svg",
+          "sha256": "d03df07aede38b9d1dd9dfb849da93c613ac7c98b83f6231b9362d46b8d02531"
+        },
+        {
+          "file": "06_answer_structure.svg",
+          "sha256": "7d9da21ebdbe098610efe8bd259a76a39affd73bbce514fc1c107b90c81effa8"
+        },
+        {
+          "file": "07_three_signals.svg",
+          "sha256": "8556aa265645e3577ddb4a7762cfc26d4c5ec4a468bd4fac3f04eaef2af45b8e"
+        },
+        {
+          "file": "08_profile.svg",
+          "sha256": "ee706367471f88d2a651128009246d1dbd7b3ccb274fadde68483b36e82da5b1"
+        },
+        {
+          "file": "09_cross_subject.svg",
+          "sha256": "ada0af35cbfe55ae5834d7e3e54866b70e33a39567f8b12db5f37c27ee559e32"
+        },
+        {
+          "file": "10_usage.svg",
+          "sha256": "f76a894153d2a1103f38fe71ca1cdc71bc6e2bbb5f07f86e8a94a9a9b264bfac"
+        },
+        {
+          "file": "11_engineering.svg",
+          "sha256": "a2779c1c106fd732d75269d2e4695fa498675108d035e593b0fcd16c0c3be360"
+        },
+        {
+          "file": "12_closing.svg",
+          "sha256": "f959f3f57be17f8797169bb82946ebf40330cbd85ee147922b9c30281e060979"
+        }
+      ]
+    },
+    "summary": {
+      "total": 12,
+      "passed": 7,
+      "warnings": 5,
+      "errors": 0,
+      "file_errors": 0,
+      "file_warnings": 5,
+      "project_errors": 0,
+      "project_warnings": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 5,
+        "issues": [
+          {
+            "file": "05_question_loop.svg",
+            "message": "Body font median 13.5 pt (balanced, target 13.5 pt), 35% of 340 body characters below 12.75 pt (30% limit)."
+          },
+          {
+            "file": "07_three_signals.svg",
+            "message": "Body font median 12.75 pt (balanced, target 13.5 pt), 28.12% of 320 body characters below 12.75 pt (30% limit)."
+          },
+          {
+            "file": "09_cross_subject.svg",
+            "message": "Body font median 12.75 pt (balanced, target 13.5 pt), 32.21% of 298 body characters below 12.75 pt (30% limit)."
+          },
+          {
+            "file": "10_usage.svg",
+            "message": "Body font median 12.75 pt (balanced, target 13.5 pt), 24.33% of 411 body characters below 12.75 pt (30% limit)."
+          },
+          {
+            "file": "12_closing.svg",
+            "message": "Body font median 14.25 pt (balanced, target 13.5 pt), 35.91% of 181 body characters below 12.75 pt (30% limit)."
+          }
+        ]
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Arial, Microsoft YaHei",
+        "Cambria, Microsoft YaHei",
+        "Consolas"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": []
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 0,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "kiosk": false,
+    "transition": {
+      "effect": "fade",
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "entrance_fade",
+      "effect_request": "entrance_fade",
+      "duration": 0.5,
+      "stagger": 0.22,
+      "trigger": "with-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": "D:\\1\\Promo_CC\\promo-cc_20261226\\backup\\20261226_161256\\svg_output",
+  "conversion_trace_path": null,
+  "warning_summaries": [
+    "quality_introduced_warnings=5"
+  ],
+  "draft_source": {
+    "output": {
+      "path": "D:\\1\\Promo_CC\\promo-cc_20261226\\validation\\preview\\draft.pptx",
+      "bytes": 106153
+    },
+    "backup_path": null,
+    "report_path": "D:\\1\\Promo_CC\\promo-cc_20261226\\validation\\preview\\draft.report.json",
+    "draft_sha256": "5296556f4dee551427531b300846518c50f1a3020e7eb8030f44c8596029dd88",
+    "report_sha256": "5674ce1a9febb1bfe9d4d96947bd3ad75f345cadd0416b99bc32cd3e12892301"
+  }
+}

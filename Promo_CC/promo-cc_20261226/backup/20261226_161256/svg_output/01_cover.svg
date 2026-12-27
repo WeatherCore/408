@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Arial, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#FAF7F2" />
+  <g id="cover-hero" data-pptx-bounds="277.23 185.51 191.54 191.54" stroke="none" fill-opacity="1">
+    <path fill="#6B4FD8" d="M 379.69662148 185.51385118 A 96 96 0 0 1 468.76614882 274.58337852 L 448.81486782 275.978508 A 76 76 0 0 0 378.301492 205.46513218 Z" />
+    <path fill="#0B756C" d="M 468.76614882 287.97662148 A 96 96 0 0 1 379.69662148 377.04614882 L 378.301492 357.09486782 A 76 76 0 0 0 448.81486782 286.581492 Z" />
+    <path fill="#9B661A" d="M 366.30337852 377.04614882 A 96 96 0 0 1 277.23385118 287.97662148 L 297.18513218 286.581492 A 76 76 0 0 0 367.698508 357.09486782 Z" />
+    <path fill="#3D7BC9" d="M 277.23385118 274.58337852 A 96 96 0 0 1 366.30337852 185.51385118 L 367.698508 205.46513218 A 76 76 0 0 0 297.18513218 275.978508 Z" />
+  </g>
+  <g id="cover-digits" data-pptx-bounds="96 157.8 501.52 302.4" fill="#1A1714" font-family="Cambria, Microsoft YaHei" font-size="252" font-weight="bold" font-style="normal" text-anchor="start">
+    <text x="96" y="372">4</text>
+    <text x="430.34352" y="372">8</text>
+  </g>
+  <g id="cover-legend" data-pptx-bounds="748 128 242.4 188">
+    <text x="748" y="140.75" font-size="15" text-anchor="start" letter-spacing="1.4" font-weight="bold" font-style="normal" fill="#6E665C">考研 408 · 四科统考</text>
+    <circle cx="756" cy="180" r="7" fill="#6B4FD8" stroke="none" />
+    <text x="776" y="183" font-size="20" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#1A1714">DS</text>
+    <text x="842" y="183" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">数据结构</text>
+    <circle cx="756" cy="222" r="7" fill="#0B756C" stroke="none" />
+    <text x="776" y="225" font-size="20" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#1A1714">CO</text>
+    <text x="842" y="225" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">计算机组成原理</text>
+    <circle cx="756" cy="264" r="7" fill="#9B661A" stroke="none" />
+    <text x="776" y="267" font-size="20" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#1A1714">OS</text>
+    <text x="842" y="267" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">操作系统</text>
+    <circle cx="756" cy="306" r="7" fill="#3D7BC9" stroke="none" />
+    <text x="776" y="309" font-size="20" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#1A1714">NET</text>
+    <text x="842" y="309" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">计算机网络</text>
+  </g>
+  <g id="cover-rule" data-pptx-bounds="71.5 539.5 1137 1">
+    <line x1="72" y1="540" x2="1208" y2="540" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="cover-title" data-pptx-bounds="72 470 551.04 40.8">
+    <text x="72" y="498.9" font-size="34" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">讲原理 · 辨易错 · 出真题 · 追弱项</text>
+  </g>
+  <g id="cover-name" data-pptx-bounds="72 568 1117.41 75.6">
+    <use data-icon="tabler-outline/school" x="74" y="588" size="30" fill="#6B4FD8" stroke-width="2" />
+    <text x="114" y="593.5" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="114" dy="0"><tspan fill="#1A1714" font-weight="bold" font-size="30">408-mentor</tspan><tspan fill="#4A4540"> 考研 408 学习导师 Skill</tspan></tspan></text>
+    <text x="72" y="637.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">把 17 年真题装进教案的 AI 良师 —— 2009–2025 · 799 道题 · 四科自适应</text>
+    <use data-icon="simple-icons/github" x="962" y="574" size="26" data-icon-style="preserve-color" />
+    <text x="996" y="585.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">WeatherCore/408</text>
+    <text x="996" y="613.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">MIT License · 开源</text>
+    <text x="996" y="637.6" font-size="16" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B4FD8">Agent Skill for 考研 408</text>
+  </g>
+  <g id="cover-chrome" data-pptx-bounds="36.5 36.5 1207 647" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1">
+    <line x1="37" y1="44" x2="51" y2="44" />
+    <line x1="44" y1="37" x2="44" y2="51" />
+    <line x1="1229" y1="44" x2="1243" y2="44" />
+    <line x1="1236" y1="37" x2="1236" y2="51" />
+    <line x1="37" y1="676" x2="51" y2="676" />
+    <line x1="44" y1="669" x2="44" y2="683" />
+    <line x1="1229" y1="676" x2="1243" y2="676" />
+    <line x1="1236" y1="669" x2="1236" y2="683" />
+  </g>
+</svg>

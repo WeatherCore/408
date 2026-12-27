@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Arial, Microsoft YaHei">
+  <defs>
+    <filter id="shadow-1">
+      <feDropShadow dx="0" dy="10" stdDeviation="26" flood-color="#000000" flood-opacity="0.16" />
+    </filter>
+    <filter id="shadow-2">
+      <feDropShadow dx="0" dy="10" stdDeviation="26" flood-color="#000000" flood-opacity="0.16" />
+    </filter>
+    <filter id="shadow-3">
+      <feDropShadow dx="0" dy="10" stdDeviation="26" flood-color="#000000" flood-opacity="0.16" />
+    </filter>
+    <filter id="shadow-4">
+      <feDropShadow dx="0" dy="10" stdDeviation="26" flood-color="#000000" flood-opacity="0.16" />
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="#F5F2EC" />
+  <g id="cover-grid" data-pptx-bounds="167.5 0 961 720" fill="none" stroke="#EEE9E0" stroke-width="1" stroke-opacity="1">
+    <line x1="168" y1="0" x2="168" y2="720" />
+    <line x1="264" y1="0" x2="264" y2="720" />
+    <line x1="360" y1="0" x2="360" y2="720" />
+    <line x1="456" y1="0" x2="456" y2="720" />
+    <line x1="552" y1="0" x2="552" y2="720" />
+    <line x1="648" y1="0" x2="648" y2="720" />
+    <line x1="744" y1="0" x2="744" y2="720" />
+    <line x1="840" y1="0" x2="840" y2="720" />
+    <line x1="936" y1="0" x2="936" y2="720" />
+    <line x1="1032" y1="0" x2="1032" y2="720" />
+    <line x1="1128" y1="0" x2="1128" y2="720" />
+  </g>
+  <g id="cover-408" data-pptx-bounds="56 92 561.22 338.4">
+    <text x="56" y="331.7" font-size="282" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">408</text>
+    <rect x="56" y="404" width="300" height="8" fill="#1F3AF0" stroke="none" />
+  </g>
+  <g id="cover-issue" data-pptx-bounds="56 436 433.52 178.4" font-style="normal" text-anchor="start">
+    <text x="56" y="449.6" font-size="16" font-family="Consolas" letter-spacing="2.4" font-weight="bold" fill="#1F3AF0">ISSUE 01 · AGENT SKILL</text>
+    <text x="56" y="505.4" font-size="44" font-family="Cambria, Microsoft YaHei" font-weight="bold" fill="#111111">考研 408 学习导师</text>
+    <text x="56" y="564.4" font-size="20" font-weight="normal" fill="#1A1917"><tspan x="56" dy="0"><tspan font-size="24" fill="#4A4742">一个把 </tspan><tspan font-size="24" fill="#111111" font-weight="bold">17 年真题</tspan><tspan font-size="24" fill="#4A4742"> 装进教案的 AI 良师</tspan></tspan></text>
+    <text x="56" y="606.7" font-size="22" letter-spacing="1" font-weight="normal" fill="#4A4742">讲原理 · 辨易错 · 出真题 · 追弱项</text>
+  </g>
+  <g id="cover-brand" data-pptx-bounds="56 640 227.77 47.2">
+    <rect x="56" y="640" width="30" height="30" fill="#111111" stroke="none" />
+    <use data-icon="simple-icons/github" x="63" y="647" size="16" fill="#FFFFFF" stroke-width="2" />
+    <text x="98" y="656.15" font-size="19" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">WeatherCore/408</text>
+    <text x="98" y="681.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">MIT License · 开源 Skill</text>
+  </g>
+  <g id="cover-clips" data-pptx-bounds="682.5 58 527 567.56">
+    <text x="694" y="69.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="2.2" font-weight="bold" font-style="normal" fill="#C4301F">真实真题页 · 单题裁剪</text>
+    <rect x="694" y="86" width="514" height="30" fill="#111111" stroke="none" />
+    <text x="708" y="106.625" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF">2012 · 第 10 题 · 排序</text>
+    <rect x="693" y="115" width="516" height="79.93501805" fill="#FFFFFF" stroke="#B9B2A6" stroke-width="1" filter="url(#shadow-1)" />
+    <image href="../images/2012_Q10.png" x="694" y="116" width="514" height="77.93501805" preserveAspectRatio="xMidYMid meet" />
+    <rect x="714" y="215.93501805" width="494" height="30" fill="#111111" stroke="none" />
+    <text x="728" y="236.56001805" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF">2025 · 第 41 题 · 综合</text>
+    <rect x="713" y="244.93501805" width="496" height="137.98375451" fill="#FFFFFF" stroke="#B9B2A6" stroke-width="1" filter="url(#shadow-2)" />
+    <image href="../images/2025_Q41.png" x="714" y="245.93501805" width="494" height="135.98375451" preserveAspectRatio="xMidYMid meet" />
+    <rect x="684" y="403.91877256" width="504" height="30" fill="#111111" stroke="none" />
+    <text x="698" y="424.54377256" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF">2025 · 第 25 题 · 调度</text>
+    <rect x="683" y="432.91877256" width="506" height="62.95306859" fill="#FFFFFF" stroke="#B9B2A6" stroke-width="1" filter="url(#shadow-3)" />
+    <image href="../images/2025_Q25.png" x="684" y="433.91877256" width="504" height="60.95306859" preserveAspectRatio="xMidYMid meet" />
+    <rect x="702" y="516.87184116" width="506" height="30" fill="#111111" stroke="none" />
+    <text x="716" y="537.49684116" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF">2025 · 第 40 题 · 协议</text>
+    <rect x="701" y="545.87184116" width="508" height="79.17870036" fill="#FFFFFF" stroke="#B9B2A6" stroke-width="1" filter="url(#shadow-4)" />
+    <image href="../images/2025_Q40.png" x="702" y="546.87184116" width="506" height="77.17870036" preserveAspectRatio="xMidYMid meet" />
+  </g>
+  <g id="cover-marks" data-pptx-bounds="27.5 27.5 1225 665" fill="none" stroke="#B9B2A6" stroke-width="1" stroke-opacity="1">
+    <line x1="28" y1="36" x2="44" y2="36" />
+    <line x1="36" y1="28" x2="36" y2="44" />
+    <line x1="1236" y1="36" x2="1252" y2="36" />
+    <line x1="1244" y1="28" x2="1244" y2="44" />
+    <line x1="28" y1="684" x2="44" y2="684" />
+    <line x1="36" y1="676" x2="36" y2="692" />
+    <line x1="1236" y1="684" x2="1252" y2="684" />
+    <line x1="1244" y1="676" x2="1244" y2="692" />
+  </g>
+</svg>

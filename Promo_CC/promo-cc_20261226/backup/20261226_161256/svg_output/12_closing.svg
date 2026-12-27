@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="ending" font-family="Arial, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#FAF7F2" />
+  <g id="p12-mark" data-pptx-bounds="864.73 168.5 298.53 263">
+    <path fill="#6B4FD8" stroke="none" fill-opacity="1" d="M 1021.50455804 168.50229985 A 132 132 0 0 1 1141.49770015 288.49544196 L 1115.596638 290.76149127 A 106 106 0 0 0 1019.23850873 194.403362 Z" />
+    <path fill="#0B756C" stroke="none" fill-opacity="1" d="M 1141.49770015 311.50455804 A 132 132 0 0 1 1021.50455804 431.49770015 L 1019.23850873 405.596638 A 106 106 0 0 0 1115.596638 309.23850873 Z" />
+    <path fill="#9B661A" stroke="none" fill-opacity="1" d="M 998.49544196 431.49770015 A 132 132 0 0 1 878.50229985 311.50455804 L 904.403362 309.23850873 A 106 106 0 0 0 1000.76149127 405.596638 Z" />
+    <path fill="#3D7BC9" stroke="none" fill-opacity="1" d="M 878.50229985 288.49544196 A 132 132 0 0 1 998.49544196 168.50229985 L 1000.76149127 194.403362 A 106 106 0 0 0 904.403362 290.76149127 Z" />
+    <text x="864.7395" y="373.5" font-size="150" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">4</text>
+    <text x="964.2465" y="373.5" font-size="150" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">0</text>
+    <text x="1063.7535" y="373.5" font-size="150" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">8</text>
+  </g>
+  <g id="p12-head" data-pptx-bounds="72 74 461.14 179.12" font-weight="bold" font-style="normal" text-anchor="start">
+    <text x="72" y="85.9" font-size="14" letter-spacing="1.6" fill="#6B4FD8">GET STARTED · 开始使用</text>
+    <text x="72" y="159.6" font-size="56" font-family="Cambria, Microsoft YaHei" fill="#1A1714">把这个链接<tspan x="72" dy="73.92" data-paragraph-soft-break="0" data-paragraph-line-break="1">丢给 Agent 就行</tspan></text>
+  </g>
+  <g id="p12-install" data-pptx-bounds="71.5 296 641 146.5">
+    <text x="72" y="308.75" font-size="15" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#6E665C">对正在用的 Agent 说：</text>
+    <rect x="72" y="326" width="640" height="116" fill="#FFFFFF" stroke="#CFC5B5" stroke-width="1" />
+    <rect x="72" y="326" width="4" height="116" fill="#6B4FD8" stroke="none" />
+    <text x="100" y="364.7" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="100" dy="0"><tspan fill="#1A1714" font-weight="bold" font-size="22">帮我安装这个 skill：</tspan></tspan></text>
+    <text x="100" y="406.4" font-size="24" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B4FD8">https://github.com/WeatherCore/408</text>
+  </g>
+  <g id="p12-links" data-pptx-bounds="72 486 582.06 86">
+    <use data-icon="simple-icons/github" x="72" y="494" size="28" data-icon-style="preserve-color" />
+    <text x="112" y="504.7" font-size="22" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">github.com/WeatherCore/408</text>
+    <use data-icon="tabler-outline/star" x="72" y="546" size="26" fill="#9B661A" stroke-width="2" />
+    <text x="112" y="556.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">如果它帮到了你的 408 备考，点一个 ⭐ 让更多考研人看到。</text>
+  </g>
+  <g id="p12-foot" data-pptx-bounds="71.5 599.5 1137 34.5">
+    <line x1="72" y1="600" x2="1208" y2="600" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1" />
+    <text x="72" y="628.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#6E665C">MIT License · 开源 · 可自由 Fork 与贡献易错档案</text>
+    <text x="908" y="628.75" font-size="15" font-family="Consolas" text-anchor="end" font-weight="bold" font-style="normal" fill="#6E665C">408-mentor</text>
+  </g>
+</svg>

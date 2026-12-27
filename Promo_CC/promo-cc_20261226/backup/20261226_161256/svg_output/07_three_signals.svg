@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#FAF7F2" />
+  <g id="p07-head" data-pptx-bounds="72 62 737.32 114.4" font-style="normal" text-anchor="start">
+    <text x="72" y="73.9" font-size="14" letter-spacing="1.6" font-weight="bold" fill="#6B4FD8">ADAPTIVE · 三信号分层</text>
+    <text x="72" y="127.7" font-size="42" font-family="Cambria, Microsoft YaHei" font-weight="bold" fill="#1A1714">三条信号，各管各的事</text>
+    <text x="72" y="168.7" font-size="22" font-weight="normal" fill="#4A4540">不是「错一题就重新定义你」—— 每条信号有明确的作用域和优先级。</text>
+  </g>
+  <g id="p07-card1" data-pptx-bounds="71.5 197.5 363 389">
+    <rect x="72" y="198" width="362" height="388" fill="#FAF7F2" stroke="#CFC3F5" stroke-width="1" />
+    <rect x="72" y="198" width="362" height="94" fill="#6B4FD8" stroke="none" />
+    <text x="96" y="244.6" font-size="36" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFFFFF">01</text>
+    <text x="154" y="240.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFFFFF">用户自声明</text>
+    <text x="154" y="266.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF" fill-opacity="0.94">最高优先级</text>
+    <text x="96" y="317.9" font-size="14" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#6B4FD8">作用域</text>
+    <text x="96" y="344.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">设定 / 覆盖水平标签</text>
+    <text x="94" y="439.65" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540" data-pptx-reflow-width="324">「第一次接触」→ 初学 · 「学过但忘<tspan x="94" dy="27.2" data-paragraph-join-space="0">了」→ 复习</tspan><tspan x="94" dy="27.2" data-paragraph-soft-break="0" data-paragraph-line-break="1">「考前冲刺」→ 冲刺</tspan></text>
+    <line x1="96" y1="518" x2="410" y2="518" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1" />
+    <use data-icon="tabler-outline/database-search" x="96" y="536" size="22" fill="#6B4FD8" stroke-width="2" />
+    <text x="126" y="547.6" font-size="16" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B4FD8">写入 profile.json 的 level 标签</text>
+  </g>
+  <g id="p07-card2" data-pptx-bounds="457.5 219.5 363 367">
+    <rect x="458" y="220" width="362" height="366" fill="#FAF7F2" stroke="#0B756C" stroke-width="1" />
+    <rect x="458" y="220" width="362" height="94" fill="#0B756C" stroke="none" />
+    <text x="482" y="266.6" font-size="36" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFFFFF">02</text>
+    <text x="540" y="262.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFFFFF">问题措辞推断</text>
+    <text x="540" y="288.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF" fill-opacity="0.94">中优先级</text>
+    <text x="482" y="339.9" font-size="14" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#0B756C">作用域</text>
+    <text x="482" y="366.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">温和修正水平标签</text>
+    <text x="480" y="466.85" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">自报初学但措辞专业 → 温和上调；<tspan x="480" dy="27.2" data-paragraph-soft-break="0" data-paragraph-line-break="1">反之亦然。不粗暴推翻自声明。</tspan></text>
+    <line x1="482" y1="518" x2="796" y2="518" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1" />
+    <use data-icon="tabler-outline/list-check" x="482" y="536" size="22" fill="#0B756C" stroke-width="2" />
+    <text x="512" y="547.6" font-size="16" text-anchor="start" font-weight="bold" font-style="normal" fill="#0B756C">写入 levelHistory 审计轨迹</text>
+  </g>
+  <g id="p07-card3" data-pptx-bounds="843.5 241.5 363 345">
+    <rect x="844" y="242" width="362" height="344" fill="#FAF7F2" stroke="#9B661A" stroke-width="1" />
+    <rect x="844" y="242" width="362" height="94" fill="#9B661A" stroke="none" />
+    <text x="868" y="288.6" font-size="36" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFFFFF">03</text>
+    <text x="926" y="284.4" font-size="24" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFFFFF">做题表现</text>
+    <text x="926" y="310.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF" fill-opacity="0.94">局部 · 不改标签</text>
+    <text x="868" y="361.9" font-size="14" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#9B661A">作用域</text>
+    <text x="868" y="388.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">当前知识点闭环内即时调节</text>
+    <text x="866" y="439.65" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540" data-pptx-reflow-width="324">连错同知识点 2 题 → 换讲法 + 降深度<tspan x="866" dy="27.2" data-paragraph-join-space="1">+ 降题难度，</tspan><tspan x="866" dy="27.2" data-paragraph-soft-break="0" data-paragraph-line-break="1">三管齐下。</tspan></text>
+    <line x1="868" y1="518" x2="1182" y2="518" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1" />
+    <use data-icon="tabler-outline/bulb" x="868" y="536" size="22" fill="#9B661A" stroke-width="2" />
+    <text x="898" y="547.6" font-size="16" text-anchor="start" font-weight="bold" font-style="normal" fill="#9B661A">不写标签，只做局部调节</text>
+  </g>
+  <g id="p07-axis" data-pptx-bounds="429.5 201.5 419 45" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1">
+    <line x1="430" y1="202" x2="462" y2="224" />
+    <line x1="816" y1="224" x2="848" y2="246" />
+  </g>
+  <g id="p07-takeaway" data-pptx-bounds="72 626 551.33 51.6" font-size="18" font-style="normal" text-anchor="start">
+    <text x="72" y="641.3" font-weight="bold" fill="#1A1714">做题表现样本太小，不能给你打「你是初学者」的标签；</text>
+    <text x="72" y="671.3" font-weight="normal" fill="#4A4540">但足以在当前知识点里换一种讲法 —— 这是真实老师会做的事。</text>
+  </g>
+  <g id="p07-pageno" data-pptx-bounds="1045.28 684 42.72 14.4">
+    <text x="1088" y="694.2" font-size="12" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#6E665C">07 / 12</text>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <defs>
+    <filter id="shadow-1">
+      <feDropShadow dx="0" dy="10" stdDeviation="26" flood-color="#000000" flood-opacity="0.16" />
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="#F5F2EC" />
+  <g id="p05-head" data-pptx-bounds="72 58 757.08 117.2" font-style="normal" text-anchor="start">
+    <text x="72" y="69.9" font-size="14" letter-spacing="2.2" font-weight="bold" fill="#1F3AF0">04 FLAGSHIP · 出题闭环</text>
+    <text x="72" y="125.1" font-size="46" font-family="Cambria, Microsoft YaHei" font-weight="bold" fill="#111111">讲完一个点，就从真题里挑一道</text>
+    <text x="72" y="167.85" font-size="21" font-weight="normal" fill="#4A4742">不是随机编题 —— 优先命中 17 年真题，裁剪为单题图，答错走四步纠错。</text>
+  </g>
+  <g id="p05-chain" data-pptx-bounds="72 196 409.6 314.4">
+    <text x="72" y="224.9" font-size="34" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#6B655C">01</text>
+    <text x="134" y="215.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">知识点讲完</text>
+    <text x="134" y="246.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">该出题检验了</text>
+    <rect x="105" y="244" width="2" height="26" fill="#B8C1F7" stroke="none" />
+    <text x="72" y="310.9" font-size="34" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">02</text>
+    <text x="134" y="301.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">倒排索引检索</text>
+    <text x="134" y="332.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">知识点 → 年份 + 题号，--syn 扩展同义词</text>
+    <rect x="105" y="330" width="2" height="26" fill="#B8C1F7" stroke="none" />
+    <text x="72" y="396.9" font-size="34" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">03</text>
+    <text x="134" y="387.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">命中真题</text>
+    <text x="134" y="418.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">展示年份 + 题号 + 题型元信息</text>
+    <rect x="105" y="416" width="2" height="26" fill="#B8C1F7" stroke="none" />
+    <text x="72" y="482.9" font-size="34" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F3AF0">04</text>
+    <text x="134" y="473.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">单题裁剪</text>
+    <text x="134" y="504.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">question_clip 只裁这一题，公式图表原貌</text>
+  </g>
+  <g id="p05-clip" data-pptx-bounds="638.5 206 543 335.2">
+    <text x="640" y="217.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.6" font-weight="bold" font-style="normal" fill="#1F3AF0">命中示例：search --syn 快排</text>
+    <rect x="640" y="232" width="540" height="32" fill="#111111" stroke="none" />
+    <text x="654" y="253.625" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF"><tspan x="654" dy="0"><tspan font-weight="bold">2012 年 · 第 10 题</tspan><tspan fill="#C9C6BF"> 数据结构 · 排序 TOPIC 一趟排序</tspan></tspan></text>
+    <rect x="639" y="263" width="542" height="83.87725632" fill="#FFFFFF" stroke="#B9B2A6" stroke-width="1" filter="url(#shadow-1)" />
+    <image href="../images/2012_Q10.png" x="640" y="264" width="540" height="81.87725632" preserveAspectRatio="xMidYMid meet" />
+    <text x="640" y="363.47725632" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">question_clip 只裁这一题 —— 邻题不剧透，公式图表保留原貌。</text>
+    <rect x="640" y="418" width="540" height="84" fill="#F5F2EC" stroke="#B9B2A6" stroke-width="1" stroke-dasharray="6 5" />
+    <text x="658" y="443.6" font-size="16" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">无匹配 · 匹配质量差</text>
+    <text x="658" y="473.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">Skill 自出题补位：琐碎知识点、未考过的角度。</text>
+    <text x="640" y="535.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4742">近 6 年（2020–2025）优先，老题补位；官方解析确认后再懒提取。</text>
+  </g>
+  <g id="p05-correction" data-pptx-bounds="53.9 584 1154.6 69.33">
+    <text x="72" y="595.9" font-size="14" text-anchor="start" letter-spacing="1" font-weight="bold" font-style="normal" fill="#111111">答错后 · 纠错四步 + 易错汇总</text>
+    <rect x="72" y="618" width="217.6" height="34" fill="#F5F2EC" stroke="#111111" stroke-width="1" />
+    <text x="72" y="647.375" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">鼓励</text>
+    <rect x="301.6" y="618" width="217.6" height="34" fill="#F5F2EC" stroke="#111111" stroke-width="1" />
+    <text x="301.6" y="647.375" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">指出错因</text>
+    <rect x="531.2" y="618" width="217.6" height="34" fill="#F5F2EC" stroke="#111111" stroke-width="1" />
+    <text x="531.2" y="647.375" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">重讲推理</text>
+    <rect x="760.8" y="618" width="217.6" height="34" fill="#F5F2EC" stroke="#111111" stroke-width="1" />
+    <text x="760.8" y="647.375" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">变式题</text>
+    <rect x="990.4" y="618" width="217.6" height="34" fill="#C4301F" stroke="#C4301F" stroke-width="1" />
+    <text x="990.4" y="647.375" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">易错汇总</text>
+  </g>
+  <g id="p05-footer" data-pptx-bounds="71.5 661.5 1137 1">
+    <line x1="72" y1="662" x2="1208" y2="662" fill="none" stroke="#D8D2C7" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="p05-footnote" data-pptx-bounds="72 672 606.35 18">
+    <text x="72" y="684.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#6B655C">连错同一知识点 2 题 → 换讲法 + 降深度 + 降题难度，只在当前知识点闭环内生效。</text>
+  </g>
+  <g id="p05-pageno" data-pptx-bounds="1065.21 684 52.79 14.4">
+    <text x="1118" y="694.2" font-size="12" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="bold" font-style="normal" fill="#6B655C">05 / 12</text>
+  </g>
+</svg>

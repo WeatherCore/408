@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "hashes": {
+    "svg_output/01_cover.svg": "88b1fa86153ca4383200b4327284e4706e4709c044482e82346a69ebad4f4f2d",
+    "svg_output/02_problem.svg": "19b54b0b7eb78283e1b410b3bc3a1ac99c975f9f00c2e199e7ec68ddd3e68ab0",
+    "svg_output/03_positioning.svg": "db07c22917234d76a4a12316445f3cdaa17106a79d6e658cd6ed0a976f80d848",
+    "svg_output/04_exam_index.svg": "060eeabe06dcd56660a45e85190afb1bd150745672149eb92d40e22ec529fcc3",
+    "svg_output/05_question_loop.svg": "bf549a20166b5335b8164ccd88c7189ecef0b28852a101f43b6cbd0684cb63c6",
+    "svg_output/06_answer_structure.svg": "8578a9b31f27a3892e4087d514263107048fe2c41bf1865e7a23345b27e4a6ed",
+    "svg_output/07_three_signals.svg": "1755a6a305528abe9e6830177ffafd7a6fc70338dfb41c15b744a27585a9cd8c",
+    "svg_output/08_profile.svg": "7a92c80abed188afce080e785bdea2f9e86a5b8a17cf4ffedd654d0e106aa1ae",
+    "svg_output/09_cross_subject.svg": "888e919e8365c5ecf606f785fe7f63246690650689332ab75d137e6e712a858d",
+    "svg_output/10_usage.svg": "0e2ae4e838f82a53f9241d7063b3f6b2f7157eecac33b50dabc53e76283732f2",
+    "svg_output/11_engineering.svg": "d31e8bbb283c0fbf2c193f5973da39d17f93d511b6f66429504a21e1006f9d8b",
+    "svg_output/12_closing.svg": "e67cd46b99f1d36e6ba400ea243e3f9fe0b31d260fa9d09be32029aec579b213"
+  }
+}

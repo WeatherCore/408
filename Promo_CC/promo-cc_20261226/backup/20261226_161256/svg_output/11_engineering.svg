@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#FAF7F2" />
+  <g id="p11-head" data-pptx-bounds="72 62 907.04 114.4" font-style="normal" text-anchor="start">
+    <text x="72" y="73.9" font-size="14" letter-spacing="1.6" font-weight="bold" fill="#6B4FD8">ENGINEERING · 可验证的工程</text>
+    <text x="72" y="127.7" font-size="42" font-family="Cambria, Microsoft YaHei" font-weight="bold" fill="#1A1714">它不是提示词包，每个数字都能跑出来</text>
+    <text x="72" y="168.7" font-size="22" font-weight="normal" fill="#4A4540">索引、答案、画像全部是结构化数据 —— 运行仓库里的命令就能复现页面上的每一项。</text>
+  </g>
+  <g id="p11-stats" data-pptx-bounds="72 206 1051.16 173.6">
+    <text x="72" y="270.6" font-size="76" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">799</text>
+    <text x="76" y="313" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="76" dy="0"><tspan fill="#1A1714" font-weight="bold">道真题</tspan></tspan></text>
+    <text x="76" y="345.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">17 年 · 每年 47 题</text>
+    <text x="76" y="373.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6E665C">680 选择 + 119 综合</text>
+    <line x1="340" y1="214" x2="340" y2="372" fill="none" stroke="#E4DDD1" stroke-width="1" stroke-opacity="1" />
+    <text x="356" y="270.6" font-size="76" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">1947</text>
+    <text x="360" y="313" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="360" dy="0"><tspan fill="#1A1714" font-weight="bold">个倒排词条</tspan></tspan></text>
+    <text x="360" y="345.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">知识点 → 年份·题号</text>
+    <text x="360" y="373.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6E665C">支持 --syn 同义扩展</text>
+    <line x1="624" y1="214" x2="624" y2="372" fill="none" stroke="#E4DDD1" stroke-width="1" stroke-opacity="1" />
+    <text x="640" y="270.6" font-size="76" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">680</text>
+    <text x="644" y="313" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="644" dy="0"><tspan fill="#1A1714" font-weight="bold">个官方答案</tspan></tspan></text>
+    <text x="644" y="345.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">17 年 × 40 题</text>
+    <text x="644" y="373.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6E665C">答案页逐题视觉核验</text>
+    <line x1="908" y1="214" x2="908" y2="372" fill="none" stroke="#E4DDD1" stroke-width="1" stroke-opacity="1" />
+    <text x="924" y="270.6" font-size="76" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">5</text>
+    <text x="928" y="313" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="928" dy="0"><tspan fill="#1A1714" font-weight="bold">个工作脚本</tspan></tspan></text>
+    <text x="928" y="345.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">Node + Python</text>
+    <text x="928" y="373.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#6E665C">含冒烟测试 · 部署同步</text>
+  </g>
+  <g id="p11-sep" data-pptx-bounds="71.5 407.5 1137 55">
+    <line x1="72" y1="408" x2="1208" y2="408" fill="none" stroke="#CFC5B5" stroke-width="1" stroke-opacity="1" />
+    <text x="72" y="434.75" font-size="15" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#6E665C" data-pptx-reflow-width="300">复现方式 · 在 408-mentor/scripts<tspan x="72" dy="22.5" data-paragraph-join-space="1">下运行</tspan></text>
+  </g>
+  <g id="p11-cmds" data-pptx-bounds="71.5 451.5 901 187">
+    <rect x="72" y="452" width="900" height="186" fill="#FFFFFF" stroke="#CFC5B5" stroke-width="1" />
+    <text x="92" y="484.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#0B756C">$</text>
+    <text x="114" y="485.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1714">exam-pdf-loader.js stats</text>
+    <text x="608" y="484.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">799 题 · 47 题/年 · 四科分布</text>
+    <line x1="92" y1="500" x2="952" y2="500" fill="none" stroke="#E4DDD1" stroke-width="1" stroke-opacity="1" />
+    <text x="92" y="526.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#0B756C">$</text>
+    <text x="114" y="527.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1714">exam-pdf-loader.js search --syn 快排</text>
+    <text x="608" y="526.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">命中 2012 年第 10 题</text>
+    <line x1="92" y1="542" x2="952" y2="542" fill="none" stroke="#E4DDD1" stroke-width="1" stroke-opacity="1" />
+    <text x="92" y="568.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#0B756C">$</text>
+    <text x="114" y="569.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1714">profile-manager.js read</text>
+    <text x="608" y="568.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">当前目录的学习画像 JSON</text>
+    <line x1="92" y1="584" x2="952" y2="584" fill="none" stroke="#E4DDD1" stroke-width="1" stroke-opacity="1" />
+    <text x="92" y="610.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#0B756C">$</text>
+    <text x="114" y="611.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1714">question_clip.py shot 2012 10</text>
+    <text x="608" y="610.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">单题裁剪 PNG，不泄露邻题</text>
+  </g>
+  <g id="p11-gates" data-pptx-bounds="1008 422 168.36 235">
+    <text x="1008" y="434.75" font-size="15" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#6B4FD8">质量闸门</text>
+    <use data-icon="tabler-outline/circle-check" x="1008" y="455" size="20" fill="#0B756C" stroke-width="2" />
+    <text x="1036" y="466.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">冒烟测试</text>
+    <text x="1036" y="486.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">5 路并发写入</text>
+    <use data-icon="tabler-outline/shield-check" x="1008" y="503" size="20" fill="#0B756C" stroke-width="2" />
+    <text x="1036" y="514.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">防污染</text>
+    <text x="1036" y="534.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">--correct 严格校验</text>
+    <use data-icon="tabler-outline/list-check" x="1008" y="551" size="20" fill="#0B756C" stroke-width="2" />
+    <text x="1036" y="562.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">裁剪嵌套</text>
+    <text x="1036" y="582.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540">裁剪框覆盖 ≥ 99%</text>
+    <use data-icon="tabler-outline/certificate" x="1008" y="599" size="20" fill="#0B756C" stroke-width="2" />
+    <text x="1036" y="610.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1714">答案核验</text>
+    <text x="1036" y="630.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#4A4540" data-pptx-reflow-width="172">17 年官方答案逐<tspan x="1036" dy="20.8" data-paragraph-join-space="0">题读图</tspan></text>
+  </g>
+  <g id="p11-pageno" data-pptx-bounds="1045.28 684 42.72 14.4">
+    <text x="1088" y="694.2" font-size="12" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#6E665C">11 / 12</text>
+  </g>
+</svg>

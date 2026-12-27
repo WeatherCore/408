@@ -1,0 +1,6 @@
+No,Filename,Width,Height,AspectRatio,PixelAspectRatio,SourceDisplayRatio,RatioSource,Format,HasTransparentPixels,UsageCount,DisplayRatioVariants,AssetKind,SvgRenderable,PptxNativeSupported,SizeKB,Category
+1,2012_Q10.png,1108,168,6.60,6.60,,native,PNG,False,1,,bitmap,True,True,45.1,Ultra-wide
+2,2025_Q12.png,1108,100,11.08,11.08,,native,PNG,False,1,,bitmap,True,True,15.0,Ultra-wide
+3,2025_Q25.png,1108,134,8.27,8.27,,native,PNG,False,1,,bitmap,True,True,38.7,Ultra-wide
+4,2025_Q40.png,1108,169,6.56,6.56,,native,PNG,False,1,,bitmap,True,True,39.8,Ultra-wide
+5,2025_Q41.png,1108,305,3.63,3.63,,native,PNG,False,1,,bitmap,True,True,86.5,Ultra-wide

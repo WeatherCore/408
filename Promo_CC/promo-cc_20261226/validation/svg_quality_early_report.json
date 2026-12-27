@@ -1,0 +1,798 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "early",
+  "canonical_authoring": true,
+  "target": "D:\\1\\Promo_CC\\promo-cc_20261226",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "154d1838152e92b82a96ace6b0cf4198a31a71ec9b7b8e19741839a3ccccfc6e",
+    "file_count": 5,
+    "files": [
+      {
+        "file": "01_cover.svg",
+        "sha256": "e2b270095b15ce57f4703573ef31270b3b944cdb6c8957e9192d160dc3489604"
+      },
+      {
+        "file": "02_problem.svg",
+        "sha256": "cfebd71759441a49486acd318750126c62cdea9a03c2d32cb81fc576d6825537"
+      },
+      {
+        "file": "03_positioning.svg",
+        "sha256": "26327e74f19a6b9b1b98a4867891dc1d70fb71a74e31e85eadb1544b56a15025"
+      },
+      {
+        "file": "04_exam_index.svg",
+        "sha256": "b57e01bb4767b348b3033d8e32a5a05b0db9b204e96fdf1cc866e616562a7f45"
+      },
+      {
+        "file": "05_question_loop.svg",
+        "sha256": "c68ef7caac52023485db50a037859ea9170c6b0905adf57d966147d65eb9da6b"
+      }
+    ]
+  },
+  "summary": {
+    "total": 5,
+    "passed": 0,
+    "warnings": 4,
+    "errors": 1,
+    "file_errors": 1,
+    "file_warnings": 4,
+    "project_errors": 0,
+    "project_warnings": 0
+  },
+  "issue_types": {
+    "Font issues": 1
+  },
+  "categories": {
+    "blocking": {
+      "count": 1,
+      "issues": [
+        {
+          "file": "04_exam_index.svg",
+          "message": "Body font median 11.2 pt (balanced, floor 12 pt), 54.84% of 310 body characters below 12 pt (50% limit)."
+        }
+      ]
+    },
+    "introduced": {
+      "count": 9,
+      "issues": [
+        {
+          "file": "01_cover.svg",
+          "message": "Body font median 12.75 pt (balanced, target 13.5 pt), 25% of 164 body characters below 12.75 pt (30% limit)."
+        },
+        {
+          "file": "02_problem.svg",
+          "message": "Low contrast on solid background for text \"一门考试\" (17px): fg #766E64 on bg #F1ECE4 (4.27:1 < 4.5:1)"
+        },
+        {
+          "file": "02_problem.svg",
+          "message": "Low contrast on solid background for text \"DS × NET 算法 × 拥塞控制\" (15px): fg #0E8A80 on bg #FAF7F2 (3.96:1 < 4.5:1)"
+        },
+        {
+          "file": "02_problem.svg",
+          "message": "Body font median 12.75 pt (balanced, target 13.5 pt), 29.65% of 199 body characters below 12.75 pt (30% limit)."
+        },
+        {
+          "file": "03_positioning.svg",
+          "message": "Independent panels separated by 9.5px (p03-row1 -> p03-row2). Widen the gap to 16-20px before shrinking type or padding."
+        },
+        {
+          "file": "03_positioning.svg",
+          "message": "Body font median 12.75 pt (balanced, target 13.5 pt), 9.09% of 275 body characters below 12.75 pt (30% limit)."
+        },
+        {
+          "file": "04_exam_index.svg",
+          "message": "Top-heavy 82 × 84px box at (1018, 418) has 6.0px top padding and 26.0px bottom padding. Use valign=\"middle\" with box_h or container in g.text()."
+        },
+        {
+          "file": "05_question_loop.svg",
+          "message": "Low contrast on solid background for text \"近 6 年（2020–2025）优先，老题补位。\" (15px): fg #766E64 on bg #F1ECE4 (4.27:1 < 4.5:1)"
+        },
+        {
+          "file": "05_question_loop.svg",
+          "message": "Body font median 12 pt (balanced, target 13.5 pt), 68.75% of 304 body characters below 12.75 pt (30% limit)."
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 5,
+    "totals": {
+      "text_elements": 130,
+      "image_placements": 0,
+      "shaped_clips": 0,
+      "nested_crops": 0,
+      "icons": 10,
+      "svg_geometry_elements": 909,
+      "preset_shapes": 0,
+      "expressive_preset_shapes": 0,
+      "page_frame_elements": 0,
+      "marker_uses": 3,
+      "inline_emphasis_runs": 8,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 0,
+      "shaped_clips": 0,
+      "icons": 3,
+      "presets": 0,
+      "expressive_presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 3,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": null,
+    "relationship_none_pages": null,
+    "relationship_unparsed_pages": null,
+    "geometry_elements": {
+      "circle": 12,
+      "ellipse": 0,
+      "line": 54,
+      "path": 5,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 838
+    },
+    "preset_names": {},
+    "expressive_preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_fit_modes": {
+      "meet": 0,
+      "slice": 0,
+      "none": 0
+    },
+    "image_page_max_frame_share_range": []
+  },
+  "typography": {
+    "total_visible_chars": 1308,
+    "p10_pt": 10.5,
+    "p50_pt": 12.8,
+    "p90_pt": 16.5,
+    "pct_below_11pt": 11.0,
+    "pct_below_12pt": 35.9,
+    "smallest_slides": [
+      {
+        "slide": "04_exam_index.svg",
+        "visible_chars": 315,
+        "p50_pt": 11.2,
+        "pct_below_11pt": 20.3
+      },
+      {
+        "slide": "05_question_loop.svg",
+        "visible_chars": 345,
+        "p50_pt": 12.0,
+        "pct_below_11pt": 5.2
+      },
+      {
+        "slide": "01_cover.svg",
+        "visible_chars": 164,
+        "p50_pt": 12.8,
+        "pct_below_11pt": 18.9
+      }
+    ],
+    "densest_slides": [
+      {
+        "slide": "05_question_loop.svg",
+        "visible_chars": 345,
+        "p50_pt": 12.0
+      },
+      {
+        "slide": "04_exam_index.svg",
+        "visible_chars": 315,
+        "p50_pt": 11.2
+      },
+      {
+        "slide": "03_positioning.svg",
+        "visible_chars": 280,
+        "p50_pt": 12.8
+      }
+    ],
+    "by_category": {
+      "body": {
+        "pct_chars": 95.7,
+        "p50_pt": 12.8
+      },
+      "footer_source": {
+        "pct_chars": 4.3,
+        "p50_pt": 11.2
+      }
+    }
+  },
+  "font_usage": [
+    {
+      "family": "Cambria, Microsoft YaHei",
+      "language": "zh-CN",
+      "slots": [
+        "latin",
+        "ea"
+      ],
+      "digits": true
+    },
+    {
+      "family": "Arial, Microsoft YaHei",
+      "language": "zh-CN",
+      "slots": [
+        "ea",
+        "latin"
+      ],
+      "digits": true
+    },
+    {
+      "family": "Consolas",
+      "language": "zh-CN",
+      "slots": [
+        "latin",
+        "ea"
+      ],
+      "digits": true
+    }
+  ],
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": [],
+    "visual_craft": []
+  },
+  "diagnostics": [
+    {
+      "page": "01_cover.svg",
+      "severity": "warning",
+      "message": "Body font median 12.75 pt (balanced, target 13.5 pt), 25% of 164 body characters below 12.75 pt (30% limit).",
+      "rule": "readability_body_small_text",
+      "repair_kind": "layout_decision",
+      "fix_hint": "Target 18-22 px (13.5-16.5 pt, start 20 px) for balanced body prose on 1280x720; tighten wording or move detail to Speaker Notes instead of shrinking text.",
+      "metrics": {
+        "consumption_mode": "balanced",
+        "body_total": 164,
+        "body_median_pt": 12.75,
+        "median_threshold_pt": 13.5,
+        "small_threshold_pt": 12.75,
+        "body_below_pct": 25.0,
+        "limit_pct": 30
+      },
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "02_problem.svg",
+      "severity": "warning",
+      "message": "Low contrast on solid background for text \"一门考试\" (17px): fg #766E64 on bg #F1ECE4 (4.27:1 < 4.5:1)",
+      "rule": "svg_contract",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Correct the reported SVG declaration in the named file and rerun the same gate.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "02_problem.svg",
+      "severity": "warning",
+      "message": "Low contrast on solid background for text \"DS × NET 算法 × 拥塞控制\" (15px): fg #0E8A80 on bg #FAF7F2 (3.96:1 < 4.5:1)",
+      "rule": "svg_contract",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Correct the reported SVG declaration in the named file and rerun the same gate.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "02_problem.svg",
+      "severity": "warning",
+      "message": "Body font median 12.75 pt (balanced, target 13.5 pt), 29.65% of 199 body characters below 12.75 pt (30% limit).",
+      "rule": "readability_body_small_text",
+      "repair_kind": "layout_decision",
+      "fix_hint": "Target 18-22 px (13.5-16.5 pt, start 20 px) for balanced body prose on 1280x720; tighten wording or move detail to Speaker Notes instead of shrinking text.",
+      "metrics": {
+        "consumption_mode": "balanced",
+        "body_total": 199,
+        "body_median_pt": 12.75,
+        "median_threshold_pt": 13.5,
+        "small_threshold_pt": 12.75,
+        "body_below_pct": 29.65,
+        "limit_pct": 30
+      },
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "03_positioning.svg",
+      "severity": "warning",
+      "message": "Independent panels separated by 9.5px (p03-row1 -> p03-row2). Widen the gap to 16-20px before shrinking type or padding.",
+      "rule": "crowded_sibling_panels",
+      "repair_kind": "layout_decision",
+      "fix_hint": "Widen the gap to 16-20px before shrinking type or padding.",
+      "metrics": {
+        "gap_px": 9.5,
+        "axis": "y",
+        "panels": [
+          "p03-row1",
+          "p03-row2"
+        ]
+      },
+      "element_id": null,
+      "group_id": "p03-row1"
+    },
+    {
+      "page": "03_positioning.svg",
+      "severity": "warning",
+      "message": "Body font median 12.75 pt (balanced, target 13.5 pt), 9.09% of 275 body characters below 12.75 pt (30% limit).",
+      "rule": "readability_body_small_text",
+      "repair_kind": "layout_decision",
+      "fix_hint": "Target 18-22 px (13.5-16.5 pt, start 20 px) for balanced body prose on 1280x720; tighten wording or move detail to Speaker Notes instead of shrinking text.",
+      "metrics": {
+        "consumption_mode": "balanced",
+        "body_total": 275,
+        "body_median_pt": 12.75,
+        "median_threshold_pt": 13.5,
+        "small_threshold_pt": 12.75,
+        "body_below_pct": 9.09,
+        "limit_pct": 30
+      },
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "04_exam_index.svg",
+      "severity": "error",
+      "message": "Body font median 11.2 pt (balanced, floor 12 pt), 54.84% of 310 body characters below 12 pt (50% limit).",
+      "rule": "readability_body_too_small",
+      "repair_kind": "layout_decision",
+      "fix_hint": "Main body copy fell below 12 pt (16 px on 1280x720). Trim slide wordiness, move secondary detail to Speaker Notes, or split the slide so body text is 18-22 px (13.5-16.5 pt, start 20 px).",
+      "metrics": {
+        "consumption_mode": "balanced",
+        "body_total": 310,
+        "body_median_pt": 11.2,
+        "median_threshold_pt": 12,
+        "small_threshold_pt": 12,
+        "body_below_pct": 54.84,
+        "limit_pct": 50
+      },
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "04_exam_index.svg",
+      "severity": "warning",
+      "message": "Top-heavy 82 × 84px box at (1018, 418) has 6.0px top padding and 26.0px bottom padding. Use valign=\"middle\" with box_h or container in g.text().",
+      "rule": "top_heavy_box_content",
+      "repair_kind": "layout_decision",
+      "fix_hint": "Use valign=\"middle\" with box_h or container in g.text().",
+      "metrics": {
+        "box_bounds": [
+          1018.0,
+          418.0,
+          82.0,
+          84.0
+        ],
+        "top_pad": 6.0,
+        "bottom_pad": 26.0,
+        "line_count": 1
+      },
+      "element_id": null,
+      "group_id": "p04-matrix"
+    },
+    {
+      "page": "05_question_loop.svg",
+      "severity": "warning",
+      "message": "Low contrast on solid background for text \"近 6 年（2020–2025）优先，老题补位。\" (15px): fg #766E64 on bg #F1ECE4 (4.27:1 < 4.5:1)",
+      "rule": "svg_contract",
+      "repair_kind": "semantic_decision",
+      "fix_hint": "Correct the reported SVG declaration in the named file and rerun the same gate.",
+      "metrics": {},
+      "element_id": null,
+      "group_id": null
+    },
+    {
+      "page": "05_question_loop.svg",
+      "severity": "warning",
+      "message": "Body font median 12 pt (balanced, target 13.5 pt), 68.75% of 304 body characters below 12.75 pt (30% limit).",
+      "rule": "readability_body_small_text",
+      "repair_kind": "layout_decision",
+      "fix_hint": "Target 18-22 px (13.5-16.5 pt, start 20 px) for balanced body prose on 1280x720; tighten wording or move detail to Speaker Notes instead of shrinking text.",
+      "metrics": {
+        "consumption_mode": "balanced",
+        "body_total": 304,
+        "body_median_pt": 12.0,
+        "median_threshold_pt": 13.5,
+        "small_threshold_pt": 12.75,
+        "body_below_pct": 68.75,
+        "limit_pct": 30
+      },
+      "element_id": null,
+      "group_id": null
+    }
+  ],
+  "files": [
+    {
+      "file": "01_cover.svg",
+      "path": "D:\\1\\Promo_CC\\promo-cc_20261226\\svg_output\\01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Body font median 12.75 pt (balanced, target 13.5 pt), 25% of 164 body characters below 12.75 pt (30% limit)."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 2,
+          "effects": {
+            "inline_emphasis_runs": 2,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 4,
+              "ellipse": 0,
+              "line": 9,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 4
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, Microsoft YaHei",
+          "Cambria, Microsoft YaHei",
+          "Consolas"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 3,
+        "overlapping_root_bounds": [
+          "<g id=\"cover-hero\"> data-pptx-bounds overlaps <g id=\"cover-digits\"> data-pptx-bounds by 191.5px x 191.5px",
+          "<g id=\"cover-hero\"> data-pptx-bounds overlaps <g id=\"cover-chrome\"> data-pptx-bounds by 191.5px x 191.5px",
+          "<g id=\"cover-digits\"> data-pptx-bounds overlaps <g id=\"cover-chrome\"> data-pptx-bounds by 501.5px x 302.4px",
+          "<g id=\"cover-legend\"> data-pptx-bounds overlaps <g id=\"cover-chrome\"> data-pptx-bounds by 242.4px x 188.0px",
+          "<g id=\"cover-title\"> data-pptx-bounds overlaps <g id=\"cover-chrome\"> data-pptx-bounds by 551.0px x 40.8px",
+          "<g id=\"cover-name\"> data-pptx-bounds overlaps <g id=\"cover-chrome\"> data-pptx-bounds by 1099.8px x 74.4px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "e2b270095b15ce57f4703573ef31270b3b944cdb6c8957e9192d160dc3489604"
+    },
+    {
+      "file": "02_problem.svg",
+      "path": "D:\\1\\Promo_CC\\promo-cc_20261226\\svg_output\\02_problem.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Low contrast on solid background for text \"一门考试\" (17px): fg #766E64 on bg #F1ECE4 (4.27:1 < 4.5:1)",
+        "Low contrast on solid background for text \"DS × NET 算法 × 拥塞控制\" (15px): fg #0E8A80 on bg #FAF7F2 (3.96:1 < 4.5:1)",
+        "Body font median 12.75 pt (balanced, target 13.5 pt), 29.65% of 199 body characters below 12.75 pt (30% limit)."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 24,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 9,
+              "circle": 6,
+              "ellipse": 0,
+              "line": 35,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, Microsoft YaHei",
+          "Cambria, Microsoft YaHei"
+        ],
+        "text_elements": 24,
+        "tspan_elements": 0,
+        "overlapping_root_bounds": [
+          "<g id=\"p02-bricks\"> data-pptx-bounds overlaps <g id=\"p02-links\"> data-pptx-bounds by 885.0px x 247.5px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "cfebd71759441a49486acd318750126c62cdea9a03c2d32cb81fc576d6825537"
+    },
+    {
+      "file": "03_positioning.svg",
+      "path": "D:\\1\\Promo_CC\\promo-cc_20261226\\svg_output\\03_positioning.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Independent panels separated by 9.5px (p03-row1 -> p03-row2). Widen the gap to 16-20px before shrinking type or padding.",
+        "Body font median 12.75 pt (balanced, target 13.5 pt), 9.09% of 275 body characters below 12.75 pt (30% limit)."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 16,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 4,
+          "effects": {
+            "inline_emphasis_runs": 2,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, Microsoft YaHei",
+          "Cambria, Microsoft YaHei"
+        ],
+        "text_elements": 16,
+        "tspan_elements": 7
+      },
+      "passed": true,
+      "source_sha256": "26327e74f19a6b9b1b98a4867891dc1d70fb71a74e31e85eadb1544b56a15025"
+    },
+    {
+      "file": "04_exam_index.svg",
+      "path": "D:\\1\\Promo_CC\\promo-cc_20261226\\svg_output\\04_exam_index.svg",
+      "exists": true,
+      "errors": [
+        "Body font median 11.2 pt (balanced, floor 12 pt), 54.84% of 310 body characters below 12 pt (50% limit)."
+      ],
+      "warnings": [
+        "Top-heavy 82 × 84px box at (1018, 418) has 6.0px top padding and 26.0px bottom padding. Use valign=\"middle\" with box_h or container in g.text()."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 42,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 814,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, Microsoft YaHei",
+          "Cambria, Microsoft YaHei",
+          "Consolas"
+        ],
+        "text_elements": 42,
+        "tspan_elements": 0
+      },
+      "passed": false,
+      "source_sha256": "b57e01bb4767b348b3033d8e32a5a05b0db9b204e96fdf1cc866e616562a7f45"
+    },
+    {
+      "file": "05_question_loop.svg",
+      "path": "D:\\1\\Promo_CC\\promo-cc_20261226\\svg_output\\05_question_loop.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Low contrast on solid background for text \"近 6 年（2020–2025）优先，老题补位。\" (15px): fg #766E64 on bg #F1ECE4 (4.27:1 < 4.5:1)",
+        "Body font median 12 pt (balanced, target 13.5 pt), 68.75% of 304 body characters below 12.75 pt (30% limit)."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 31,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 4,
+          "effects": {
+            "inline_emphasis_runs": 4,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 12,
+              "circle": 2,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 3
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, Microsoft YaHei",
+          "Cambria, Microsoft YaHei",
+          "Consolas"
+        ],
+        "text_elements": 31,
+        "tspan_elements": 8
+      },
+      "passed": true,
+      "source_sha256": "c68ef7caac52023485db50a037859ea9170c6b0905adf57d966147d65eb9da6b"
+    }
+  ]
+}
